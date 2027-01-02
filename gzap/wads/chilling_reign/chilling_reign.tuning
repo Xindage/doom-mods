@@ -735,6 +735,7 @@ AP-CHECK { "id": 853, "name": "E1M6 - Secret 1297", "pos": ["E1M6","secret","sec
 AP-CHECK { "id": 824, "name": "E1M6 - Green Key", "pos": ["E1M6",2576,744,176], "keys": [] }
 AP-CHECK { "id": 852, "name": "E1M6 - Secret 1269", "pos": ["E1M6","secret","sector",1269], "keys": [] }
 AP-CHECK { "id": 816, "name": "E1M6 - Exit", "pos": ["E1M6","exit"], "keys": ["KeyGreen"] }
+AP-CHECK { "id": 816, "name": "E1M6 - Exit", "pos": ["E1M6","exit"], "keys": ["KeyYellow"] }
 AP-CHECK { "id": 923, "name": "E1M7 - Crystal Vial [SE]", "pos": ["E1M7",896,-192,-32], "keys": [] }
 AP-CHECK { "id": 925, "name": "E1M7 - Dragon Claw", "pos": ["E1M7",960,-64,-32], "keys": [] }
 AP-CHECK { "id": 899, "name": "E1M7 - Claw Orbs [960,352]", "pos": ["E1M7",960,352,-48], "keys": [] }
