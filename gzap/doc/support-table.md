@@ -132,6 +132,7 @@ Map packs that use vanilla or lightly-modified monsters, weapons, etc.
 | [Alien Vendetta]                 |   32 |     325 |    535 |     715 | complete | [notes](../wads/alien_vendetta/NOTES.txt) |
 | [Amalgoom]                       |   37 |     244 |    848 |    1191 | full     | Must use [RC4](https://www.doomworld.com/forum/topic/152974-amalgoom-rc4-sandy-petersen-interview) version and the [hotfix](https://www.doomworld.com/forum/post/2965170). Details at [#53](https://github.com/ToxicFrog/doom-mods/pull/53). |
 | [Ancient Aliens]                 |   32 |     252 |    536 |     645 | complete | |
+| [Chilling Reing]                 |    9 |     156 |     66 |     111 | complete | [v1.0](https://www.doomworld.com/forum/topic/149730-heretic-chilling-reign-a-wintery-episode-for-crispy-heretic-or-gzdoom/). May be compatible with snowless version.|
 | [Demonfear]                      |   32 |      39 |    271 |     335 | complete | |
 | [Eviternity]                     |   32 |     297 |    592 |     771 | complete | |
 | [Eviternity II]                  |   36 |     470 |    724 |     920 | complete | |
@@ -147,6 +148,7 @@ Map packs that use vanilla or lightly-modified monsters, weapons, etc.
 [Alien Vendetta]: ../../release/apworlds/zdoom_alien_vendetta.apworld
 [Amalgoom]: ../../release/apworlds/zdoom_amalgoom.apworld
 [Ancient Aliens]: ../../release/apworlds/zdoom_ancient_aliens.apworld
+[Chilling Reing]: ../../release/apworlds/zdoom_chilling_reign.apworld
 [Demonfear]: ../../release/apworlds/zdoom_demonfear.apworld
 [Eviternity]: ../../release/apworlds/zdoom_eviternity.apworld
 [Eviternity II]: ../../release/apworlds/zdoom_eviternity_ii.apworld

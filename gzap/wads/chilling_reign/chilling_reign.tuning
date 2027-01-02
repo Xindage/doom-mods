@@ -1,0 +1,1276 @@
+AP-CHECK { "id": 242, "name": "E1M1 - Wand Crystals [NE]", "pos": ["E1M1",-4224,984,-208], "keys": [] }
+AP-CHECK { "id": 164, "name": "E1M1 - Crystal Geode", "pos": ["E1M1",-4224,984,-208], "keys": [] }
+AP-CHECK { "id": 240, "name": "E1M1 - Wand Crystals [-4856,-16]", "pos": ["E1M1",-4856,-16,-352], "keys": [] }
+AP-CHECK { "id": 241, "name": "E1M1 - Wand Crystals [-4968,-16]", "pos": ["E1M1",-4968,-16,-352], "keys": [] }
+AP-CHECK { "id": 174, "name": "E1M1 - Crystal Vial [-4816,-1136]", "pos": ["E1M1",-4816,-1136,-368], "keys": [] }
+AP-CHECK { "id": 173, "name": "E1M1 - Crystal Vial [-4656,-1160]", "pos": ["E1M1",-4656,-1160,-368], "keys": [] }
+AP-CHECK { "id": 149, "name": "E1M1 - Claw Orbs [-4660,-984]", "pos": ["E1M1",-4660,-984,-368], "keys": [] }
+AP-CHECK { "id": 182, "name": "E1M1 - Dragon Claw", "pos": ["E1M1",-4708,-920,-368], "keys": [] }
+AP-CHECK { "id": 151, "name": "E1M1 - Claw Orbs [-4772,-952]", "pos": ["E1M1",-4772,-952,-368], "keys": [] }
+AP-CHECK { "id": 150, "name": "E1M1 - Claw Orbs [-4672,-868]", "pos": ["E1M1",-4672,-868,-368], "keys": [] }
+AP-CHECK { "id": 189, "name": "E1M1 - Energy Orb [W]", "pos": ["E1M1",-3520,-936,-384], "keys": [] }
+AP-CHECK { "id": 147, "name": "E1M1 - Claw Orbs [-2920,-864]", "pos": ["E1M1",-2920,-864,-304], "keys": [] }
+AP-CHECK { "id": 146, "name": "E1M1 - Claw Orbs [-2888,-888]", "pos": ["E1M1",-2888,-888,-304], "keys": [] }
+AP-CHECK { "id": 145, "name": "E1M1 - Claw Orbs [-2888,-840]", "pos": ["E1M1",-2888,-840,-304], "keys": [] }
+AP-CHECK { "id": 144, "name": "E1M1 - Claw Orbs [-2856,-864]", "pos": ["E1M1",-2856,-864,-304], "keys": [] }
+AP-CHECK { "id": 197, "name": "E1M1 - Ethereal Arrows [-3032,-968]", "pos": ["E1M1",-3032,-968,-304], "keys": [] }
+AP-CHECK { "id": 222, "name": "E1M1 - Quartz Flask [-3016,-1112]", "pos": ["E1M1",-3016,-1112,-304], "keys": [] }
+AP-CHECK { "id": 172, "name": "E1M1 - Crystal Vial [-2976,-1200]", "pos": ["E1M1",-2976,-1200,-304], "keys": [] }
+AP-CHECK { "id": 171, "name": "E1M1 - Crystal Vial [-2920,-1224]", "pos": ["E1M1",-2920,-1224,-304], "keys": [] }
+AP-CHECK { "id": 198, "name": "E1M1 - Ethereal Arrows [-3048,-920]", "pos": ["E1M1",-3048,-920,-304], "keys": [] }
+AP-CHECK { "id": 196, "name": "E1M1 - Ethereal Arrows [-2192,-864]", "pos": ["E1M1",-2192,-864,-384], "keys": [] }
+AP-CHECK { "id": 208, "name": "E1M1 - Ethereal Crossbow", "pos": ["E1M1",-2144,-864,-384], "keys": [] }
+AP-CHECK { "id": 194, "name": "E1M1 - Ethereal Arrows [-2176,-816]", "pos": ["E1M1",-2176,-816,-384], "keys": [] }
+AP-CHECK { "id": 169, "name": "E1M1 - Crystal Vial [-2096,-864]", "pos": ["E1M1",-2096,-864,-384], "keys": [] }
+AP-CHECK { "id": 195, "name": "E1M1 - Ethereal Arrows [-2176,-912]", "pos": ["E1M1",-2176,-912,-384], "keys": [] }
+AP-CHECK { "id": 152, "name": "E1M1 - Claw Orbs [-4936,-384]", "pos": ["E1M1",-4936,-384,-272], "keys": [] }
+AP-CHECK { "id": 231, "name": "E1M1 - Secret 88", "pos": ["E1M1","secret","sector",88], "keys": [] }
+AP-CHECK { "id": 210, "name": "E1M1 - Gauntlets of the Necromancer", "pos": ["E1M1",-5000,-416,-272], "keys": [] }
+AP-CHECK { "id": 175, "name": "E1M1 - Crystal Vial [-5064,-424]", "pos": ["E1M1",-5064,-424,-272], "keys": [] }
+AP-CHECK { "id": 220, "name": "E1M1 - Morph Ovum", "pos": ["E1M1",-5024,-352,-272], "keys": [] }
+AP-CHECK { "id": 153, "name": "E1M1 - Claw Orbs [-4984,-488]", "pos": ["E1M1",-4984,-488,-272], "keys": [] }
+AP-CHECK { "id": 142, "name": "E1M1 - Claw Orbs [-1952,-864]", "pos": ["E1M1",-1952,-864,0], "keys": [] }
+AP-CHECK { "id": 188, "name": "E1M1 - Energy Orb [Center]", "pos": ["E1M1",-1952,-672,0], "keys": [] }
+AP-CHECK { "id": 141, "name": "E1M1 - Claw Orbs [-1952,-672]", "pos": ["E1M1",-1952,-672,0], "keys": [] }
+AP-CHECK { "id": 193, "name": "E1M1 - Ethereal Arrows [-1952,-1056]", "pos": ["E1M1",-1952,-1056,0], "keys": [] }
+AP-CHECK { "id": 140, "name": "E1M1 - Claw Orbs [-1952,-1056]", "pos": ["E1M1",-1952,-1056,0], "keys": [] }
+AP-CHECK { "id": 236, "name": "E1M1 - Time Bomb of the Ancients [-2056,-536]", "pos": ["E1M1",-2056,-536,8], "keys": [] }
+AP-CHECK { "id": 237, "name": "E1M1 - Time Bomb of the Ancients [-2088,-536]", "pos": ["E1M1",-2088,-536,8], "keys": [] }
+AP-CHECK { "id": 170, "name": "E1M1 - Crystal Vial [-2160,-664]", "pos": ["E1M1",-2160,-664,0], "keys": [] }
+AP-CHECK { "id": 228, "name": "E1M1 - Quiver of Ethereal Arrows [SW]", "pos": ["E1M1",-1240,-1384,64], "keys": [] }
+AP-CHECK { "id": 207, "name": "E1M1 - Ethereal Arrows [S]", "pos": ["E1M1",-1240,-1384,64], "keys": [] }
+AP-CHECK { "id": 133, "name": "E1M1 - Claw Orbs [-1328,-1184]", "pos": ["E1M1",-1328,-1184,64], "keys": [] }
+AP-CHECK { "id": 134, "name": "E1M1 - Claw Orbs [-1456,-1184]", "pos": ["E1M1",-1456,-1184,64], "keys": [] }
+AP-CHECK { "id": 163, "name": "E1M1 - Claw Orbs [S]", "pos": ["E1M1",-1584,-1184,64], "keys": [] }
+AP-CHECK { "id": 168, "name": "E1M1 - Crystal Vial [-1760,-1184]", "pos": ["E1M1",-1760,-1184,64], "keys": [] }
+AP-CHECK { "id": 181, "name": "E1M1 - Crystal Vial [S]", "pos": ["E1M1",-1736,-1224,64], "keys": [] }
+AP-CHECK { "id": 235, "name": "E1M1 - Time Bomb of the Ancients [-1704,-1528]", "pos": ["E1M1",-1704,-1528,64], "keys": [] }
+AP-CHECK { "id": 192, "name": "E1M1 - Ethereal Arrows [-1840,-792]", "pos": ["E1M1",-1840,-792,64], "keys": [] }
+AP-CHECK { "id": 238, "name": "E1M1 - Time Bomb of the Ancients [SE]", "pos": ["E1M1",-1496,-1568,64], "keys": [] }
+AP-CHECK { "id": 234, "name": "E1M1 - Time Bomb of the Ancients [-1688,-1568]", "pos": ["E1M1",-1688,-1568,64], "keys": [] }
+AP-CHECK { "id": 230, "name": "E1M1 - Secret 39", "pos": ["E1M1","secret","sector",39], "keys": [] }
+AP-CHECK { "id": 221, "name": "E1M1 - Quartz Flask [-2072,-472]", "pos": ["E1M1",-2072,-472,8], "keys": [] }
+AP-CHECK { "id": 239, "name": "E1M1 - Tome of Power", "pos": ["E1M1",-2200,-536,8], "keys": [] }
+AP-CHECK { "id": 185, "name": "E1M1 - Energy Orb [16,-1744]", "pos": ["E1M1",16,-1744,-4], "keys": [] }
+AP-CHECK { "id": 157, "name": "E1M1 - Claw Orbs [16,-1744]", "pos": ["E1M1",16,-1744,-4], "keys": [] }
+AP-CHECK { "id": 186, "name": "E1M1 - Energy Orb [24,-1680]", "pos": ["E1M1",24,-1680,-4], "keys": [] }
+AP-CHECK { "id": 158, "name": "E1M1 - Claw Orbs [24,-1680]", "pos": ["E1M1",24,-1680,-4], "keys": [] }
+AP-CHECK { "id": 190, "name": "E1M1 - Ethereal Arrows [-1184,-840]", "pos": ["E1M1",-1184,-840,0], "keys": [] }
+AP-CHECK { "id": 191, "name": "E1M1 - Ethereal Arrows [-1216,-872]", "pos": ["E1M1",-1216,-872,0], "keys": [] }
+AP-CHECK { "id": 165, "name": "E1M1 - Crystal Vial [-1560,-984]", "pos": ["E1M1",-1560,-984,0], "keys": [] }
+AP-CHECK { "id": 166, "name": "E1M1 - Crystal Vial [-1600,-960]", "pos": ["E1M1",-1600,-960,0], "keys": [] }
+AP-CHECK { "id": 167, "name": "E1M1 - Crystal Vial [-1624,-920]", "pos": ["E1M1",-1624,-920,0], "keys": [] }
+AP-CHECK { "id": 138, "name": "E1M1 - Claw Orbs [-1680,-288]", "pos": ["E1M1",-1680,-288,8], "keys": [] }
+AP-CHECK { "id": 139, "name": "E1M1 - Claw Orbs [-1696,-216]", "pos": ["E1M1",-1696,-216,24], "keys": [] }
+AP-CHECK { "id": 137, "name": "E1M1 - Claw Orbs [-1680,-128]", "pos": ["E1M1",-1680,-128,40], "keys": [] }
+AP-CHECK { "id": 136, "name": "E1M1 - Claw Orbs [-1608,-80]", "pos": ["E1M1",-1608,-80,56], "keys": [] }
+AP-CHECK { "id": 135, "name": "E1M1 - Claw Orbs [-1528,-56]", "pos": ["E1M1",-1528,-56,72], "keys": [] }
+AP-CHECK { "id": 183, "name": "E1M1 - Energy Orb [-424,-800]", "pos": ["E1M1",-424,-800,104], "keys": [] }
+AP-CHECK { "id": 148, "name": "E1M1 - Claw Orbs [-424,-800]", "pos": ["E1M1",-424,-800,104], "keys": [] }
+AP-CHECK { "id": 206, "name": "E1M1 - Ethereal Arrows [SE]", "pos": ["E1M1",-368,-808,104], "keys": [] }
+AP-CHECK { "id": 143, "name": "E1M1 - Claw Orbs [-264,-1392]", "pos": ["E1M1",-264,-1392,0], "keys": [] }
+AP-CHECK { "id": 180, "name": "E1M1 - Crystal Vial [SE]", "pos": ["E1M1",320,-1400,0], "keys": [] }
+AP-CHECK { "id": 233, "name": "E1M1 - Silver Shield", "pos": ["E1M1",0,-512,32], "keys": [] }
+AP-CHECK { "id": 200, "name": "E1M1 - Ethereal Arrows [384,-192]", "pos": ["E1M1",384,-192,32], "keys": [] }
+AP-CHECK { "id": 187, "name": "E1M1 - Energy Orb [96,-416]", "pos": ["E1M1",96,-416,40], "keys": [] }
+AP-CHECK { "id": 184, "name": "E1M1 - Energy Orb [-96,-416]", "pos": ["E1M1",-96,-416,40], "keys": [] }
+AP-CHECK { "id": 199, "name": "E1M1 - Ethereal Arrows [-384,-192]", "pos": ["E1M1",-384,-192,32], "keys": [] }
+AP-CHECK { "id": 227, "name": "E1M1 - Quiver of Ethereal Arrows [NE]", "pos": ["E1M1",0,768,32], "keys": [] }
+AP-CHECK { "id": 205, "name": "E1M1 - Ethereal Arrows [NE]", "pos": ["E1M1",0,768,32], "keys": [] }
+AP-CHECK { "id": 155, "name": "E1M1 - Claw Orbs [-640,192]", "pos": ["E1M1",-640,192,256], "keys": [] }
+AP-CHECK { "id": 156, "name": "E1M1 - Claw Orbs [-640,96]", "pos": ["E1M1",-640,96,256], "keys": [] }
+AP-CHECK { "id": 154, "name": "E1M1 - Claw Orbs [-640,0]", "pos": ["E1M1",-640,0,256], "keys": [] }
+AP-CHECK { "id": 201, "name": "E1M1 - Ethereal Arrows [640,0]", "pos": ["E1M1",640,0,256], "keys": [] }
+AP-CHECK { "id": 202, "name": "E1M1 - Ethereal Arrows [640,192]", "pos": ["E1M1",640,192,256], "keys": [] }
+AP-CHECK { "id": 226, "name": "E1M1 - Quartz Flask [E]", "pos": ["E1M1",544,480,256], "keys": [] }
+AP-CHECK { "id": 204, "name": "E1M1 - Ethereal Arrows [920,448]", "pos": ["E1M1",920,448,256], "keys": [] }
+AP-CHECK { "id": 178, "name": "E1M1 - Crystal Vial [920,288]", "pos": ["E1M1",920,288,264], "keys": [] }
+AP-CHECK { "id": 159, "name": "E1M1 - Claw Orbs [920,160]", "pos": ["E1M1",920,160,256], "keys": [] }
+AP-CHECK { "id": 161, "name": "E1M1 - Claw Orbs [920,96]", "pos": ["E1M1",920,96,256], "keys": [] }
+AP-CHECK { "id": 160, "name": "E1M1 - Claw Orbs [920,32]", "pos": ["E1M1",920,32,256], "keys": [] }
+AP-CHECK { "id": 177, "name": "E1M1 - Crystal Vial [920,-96]", "pos": ["E1M1",920,-96,264], "keys": [] }
+AP-CHECK { "id": 203, "name": "E1M1 - Ethereal Arrows [920,-256]", "pos": ["E1M1",920,-256,256], "keys": [] }
+AP-CHECK { "id": 219, "name": "E1M1 - Hellstaff Runes [W]", "pos": ["E1M1",-920,448,256], "keys": [] }
+AP-CHECK { "id": 225, "name": "E1M1 - Quartz Flask [Center]", "pos": ["E1M1",-920,288,264], "keys": [] }
+AP-CHECK { "id": 132, "name": "E1M1 - Bag of Holding", "pos": ["E1M1",-920,96,256], "keys": [] }
+AP-CHECK { "id": 176, "name": "E1M1 - Crystal Vial [-920,-96]", "pos": ["E1M1",-920,-96,264], "keys": [] }
+AP-CHECK { "id": 218, "name": "E1M1 - Hellstaff Runes [SW]", "pos": ["E1M1",-920,-256,256], "keys": [] }
+AP-CHECK { "id": 223, "name": "E1M1 - Quartz Flask [-64,1088]", "pos": ["E1M1",-64,1088,32], "keys": [] }
+AP-CHECK { "id": 224, "name": "E1M1 - Quartz Flask [64,1088]", "pos": ["E1M1",64,1088,32], "keys": [] }
+AP-CHECK { "id": 217, "name": "E1M1 - Hellstaff Runes [64,1472]", "pos": ["E1M1",64,1472,32], "keys": [] }
+AP-CHECK { "id": 211, "name": "E1M1 - Greater Runes [E]", "pos": ["E1M1",64,1472,32], "keys": [] }
+AP-CHECK { "id": 213, "name": "E1M1 - Hellstaff", "pos": ["E1M1",0,1472,32], "keys": [] }
+AP-CHECK { "id": 215, "name": "E1M1 - Hellstaff Runes [-64,1472]", "pos": ["E1M1",-64,1472,32], "keys": [] }
+AP-CHECK { "id": 212, "name": "E1M1 - Greater Runes [W]", "pos": ["E1M1",-64,1472,32], "keys": [] }
+AP-CHECK { "id": 216, "name": "E1M1 - Hellstaff Runes [384,1280]", "pos": ["E1M1",384,1280,32], "keys": [] }
+AP-CHECK { "id": 162, "name": "E1M1 - Claw Orbs [NE]", "pos": ["E1M1",384,1664,32], "keys": [] }
+AP-CHECK { "id": 214, "name": "E1M1 - Hellstaff Runes [-384,1664]", "pos": ["E1M1",-384,1664,32], "keys": [] }
+AP-CHECK { "id": 179, "name": "E1M1 - Crystal Vial [NE]", "pos": ["E1M1",-384,1280,32], "keys": [] }
+AP-CHECK { "id": 229, "name": "E1M1 - Secret 2113", "pos": ["E1M1","secret","sector",2113], "keys": [] }
+AP-CHECK { "id": 232, "name": "E1M1 - Shadowsphere", "pos": ["E1M1",-552,792,192], "keys": [] }
+AP-CHECK { "id": 209, "name": "E1M1 - Exit", "pos": ["E1M1","exit"], "keys": [] }
+AP-CHECK { "id": 314, "name": "E1M2 - Ethereal Crossbow", "pos": ["E1M2",0,2816,32], "keys": [] }
+AP-CHECK { "id": 346, "name": "E1M2 - Quiver of Ethereal Arrows [S]", "pos": ["E1M2",0,3008,32], "keys": [] }
+AP-CHECK { "id": 309, "name": "E1M2 - Ethereal Arrows [1024,3712]", "pos": ["E1M2",1024,3712,-160], "keys": [] }
+AP-CHECK { "id": 312, "name": "E1M2 - Ethereal Arrows [904,4096]", "pos": ["E1M2",904,4096,32], "keys": [] }
+AP-CHECK { "id": 283, "name": "E1M2 - Crystal Vial [1024,4232]", "pos": ["E1M2",1024,4232,32], "keys": [] }
+AP-CHECK { "id": 265, "name": "E1M2 - Claw Orbs [1144,4096]", "pos": ["E1M2",1144,4096,32], "keys": [] }
+AP-CHECK { "id": 282, "name": "E1M2 - Crystal Vial [1024,3960]", "pos": ["E1M2",1024,3960,32], "keys": [] }
+AP-CHECK { "id": 344, "name": "E1M2 - Quiver of Ethereal Arrows [E]", "pos": ["E1M2",1024,4672,-160], "keys": [] }
+AP-CHECK { "id": 267, "name": "E1M2 - Claw Orbs [480,4704]", "pos": ["E1M2",480,4704,-256], "keys": [] }
+AP-CHECK { "id": 287, "name": "E1M2 - Dragon Claw", "pos": ["E1M2",512,4672,-256], "keys": [] }
+AP-CHECK { "id": 266, "name": "E1M2 - Claw Orbs [480,4640]", "pos": ["E1M2",480,4640,-256], "keys": [] }
+AP-CHECK { "id": 269, "name": "E1M2 - Claw Orbs [544,4704]", "pos": ["E1M2",544,4704,-256], "keys": [] }
+AP-CHECK { "id": 268, "name": "E1M2 - Claw Orbs [544,4640]", "pos": ["E1M2",544,4640,-256], "keys": [] }
+AP-CHECK { "id": 310, "name": "E1M2 - Ethereal Arrows [288,4576]", "pos": ["E1M2",288,4576,-244], "keys": [] }
+AP-CHECK { "id": 284, "name": "E1M2 - Crystal Vial [288,4768]", "pos": ["E1M2",288,4768,-244], "keys": [] }
+AP-CHECK { "id": 333, "name": "E1M2 - Flame Orbs [E]", "pos": ["E1M2",32,4640,-252], "keys": [] }
+AP-CHECK { "id": 301, "name": "E1M2 - Ethereal Arrows [-160,4640]", "pos": ["E1M2",-160,4640,-256], "keys": [] }
+AP-CHECK { "id": 305, "name": "E1M2 - Ethereal Arrows [-384,4768]", "pos": ["E1M2",-384,4768,-244], "keys": [] }
+AP-CHECK { "id": 278, "name": "E1M2 - Crystal Vial [-512,4672]", "pos": ["E1M2",-512,4672,-256], "keys": [] }
+AP-CHECK { "id": 356, "name": "E1M2 - Wand Crystals [W]", "pos": ["E1M2",-640,4768,-244], "keys": [] }
+AP-CHECK { "id": 351, "name": "E1M2 - Time Bomb of the Ancients [NW]", "pos": ["E1M2",-872,4536,-256], "keys": [] }
+AP-CHECK { "id": 352, "name": "E1M2 - Time Bomb of the Ancients [N]", "pos": ["E1M2",-792,4536,-256], "keys": [] }
+AP-CHECK { "id": 295, "name": "E1M2 - Ethereal Arrows [-1232,4672]", "pos": ["E1M2",-1232,4672,-256], "keys": [] }
+AP-CHECK { "id": 281, "name": "E1M2 - Crystal Vial [-984,4520]", "pos": ["E1M2",-984,4520,-256], "keys": [] }
+AP-CHECK { "id": 280, "name": "E1M2 - Crystal Vial [-984,4440]", "pos": ["E1M2",-984,4440,-256], "keys": [] }
+AP-CHECK { "id": 288, "name": "E1M2 - Energy Orb [-160,4320]", "pos": ["E1M2",-160,4320,-256], "keys": [] }
+AP-CHECK { "id": 254, "name": "E1M2 - Claw Orbs [-160,4320]", "pos": ["E1M2",-160,4320,-256], "keys": [] }
+AP-CHECK { "id": 311, "name": "E1M2 - Ethereal Arrows [32,4320]", "pos": ["E1M2",32,4320,-256], "keys": [] }
+AP-CHECK { "id": 306, "name": "E1M2 - Ethereal Arrows [-512,4256]", "pos": ["E1M2",-512,4256,-256], "keys": [] }
+AP-CHECK { "id": 292, "name": "E1M2 - Energy Orb [S]", "pos": ["E1M2",-608,3936,-256], "keys": [] }
+AP-CHECK { "id": 264, "name": "E1M2 - Claw Orbs [-608,3936]", "pos": ["E1M2",-608,3936,-256], "keys": [] }
+AP-CHECK { "id": 270, "name": "E1M2 - Claw Orbs [SE]", "pos": ["E1M2",-416,3936,-256], "keys": [] }
+AP-CHECK { "id": 300, "name": "E1M2 - Ethereal Arrows [-160,4000]", "pos": ["E1M2",-160,4000,-244], "keys": [] }
+AP-CHECK { "id": 276, "name": "E1M2 - Crystal Vial [-160,3808]", "pos": ["E1M2",-160,3808,-244], "keys": [] }
+AP-CHECK { "id": 348, "name": "E1M2 - Secret 796", "pos": ["E1M2","secret","sector",796], "keys": [] }
+AP-CHECK { "id": 319, "name": "E1M2 - Flame Orbs [-160,3424]", "pos": ["E1M2",-160,3424,-240], "keys": [] }
+AP-CHECK { "id": 342, "name": "E1M2 - Quartz Flask [S]", "pos": ["E1M2",-288,3552,-240], "keys": [] }
+AP-CHECK { "id": 337, "name": "E1M2 - Mystic Urn", "pos": ["E1M2",-416,3488,-112], "keys": [] }
+AP-CHECK { "id": 341, "name": "E1M2 - Quartz Flask [SW]", "pos": ["E1M2",-1112,3824,-256], "keys": [] }
+AP-CHECK { "id": 246, "name": "E1M2 - Claw Orbs [-1156,4024]", "pos": ["E1M2",-1156,4024,-232], "keys": [] }
+AP-CHECK { "id": 251, "name": "E1M2 - Claw Orbs [-1276,4020]", "pos": ["E1M2",-1276,4020,-208], "keys": [] }
+AP-CHECK { "id": 253, "name": "E1M2 - Claw Orbs [-1348,3924]", "pos": ["E1M2",-1348,3924,-184], "keys": [] }
+AP-CHECK { "id": 252, "name": "E1M2 - Claw Orbs [-1320,3808]", "pos": ["E1M2",-1320,3808,-160], "keys": [] }
+AP-CHECK { "id": 247, "name": "E1M2 - Claw Orbs [-1216,3768]", "pos": ["E1M2",-1216,3768,-144], "keys": [] }
+AP-CHECK { "id": 294, "name": "E1M2 - Ethereal Arrows [-1144,3144]", "pos": ["E1M2",-1144,3144,-128], "keys": [] }
+AP-CHECK { "id": 272, "name": "E1M2 - Crystal Vial [-1104,3080]", "pos": ["E1M2",-1104,3080,-128], "keys": [] }
+AP-CHECK { "id": 353, "name": "E1M2 - Time Bomb of the Ancients [SW]", "pos": ["E1M2",-1160,3008,-128], "keys": [] }
+AP-CHECK { "id": 297, "name": "E1M2 - Ethereal Arrows [-1264,3000]", "pos": ["E1M2",-1264,3000,-128], "keys": [] }
+AP-CHECK { "id": 273, "name": "E1M2 - Crystal Vial [-1328,3080]", "pos": ["E1M2",-1328,3080,-128], "keys": [] }
+AP-CHECK { "id": 250, "name": "E1M2 - Claw Orbs [-1272,3144]", "pos": ["E1M2",-1272,3144,-128], "keys": [] }
+AP-CHECK { "id": 357, "name": "E1M2 - Yellow Key", "pos": ["E1M2",-1216,3072,-112], "keys": [] }
+AP-CHECK { "id": 293, "name": "E1M2 - Ethereal Arrows [-1056,3456]", "pos": ["E1M2",-1056,3456,-128], "keys": [] }
+AP-CHECK { "id": 285, "name": "E1M2 - Crystal Vial [SW]", "pos": ["E1M2",-1344,3456,-128], "keys": [] }
+AP-CHECK { "id": 334, "name": "E1M2 - Flame Orbs [S]", "pos": ["E1M2",-904,3656,-128], "keys": [] }
+AP-CHECK { "id": 331, "name": "E1M2 - Flame Orbs [-856,3680]", "pos": ["E1M2",-856,3680,-128], "keys": [] }
+AP-CHECK { "id": 338, "name": "E1M2 - Phoenix Rod", "pos": ["E1M2",-896,3712,-128], "keys": [] }
+AP-CHECK { "id": 326, "name": "E1M2 - Flame Orbs [-512,3616]", "pos": ["E1M2",-512,3616,-184], "keys": [] }
+AP-CHECK { "id": 327, "name": "E1M2 - Flame Orbs [-512,3648]", "pos": ["E1M2",-512,3648,-184], "keys": [] }
+AP-CHECK { "id": 328, "name": "E1M2 - Flame Orbs [-512,3680]", "pos": ["E1M2",-512,3680,-184], "keys": [] }
+AP-CHECK { "id": 329, "name": "E1M2 - Flame Orbs [-512,3736]", "pos": ["E1M2",-512,3736,-184], "keys": [] }
+AP-CHECK { "id": 330, "name": "E1M2 - Flame Orbs [-512,3768]", "pos": ["E1M2",-512,3768,-184], "keys": [] }
+AP-CHECK { "id": 349, "name": "E1M2 - Silver Shield", "pos": ["E1M2",-512,3800,-184], "keys": [] }
+AP-CHECK { "id": 291, "name": "E1M2 - Energy Orb [288,4192]", "pos": ["E1M2",288,4192,-244], "keys": [] }
+AP-CHECK { "id": 340, "name": "E1M2 - Quartz Flask [SE]", "pos": ["E1M2",288,4384,-244], "keys": [] }
+AP-CHECK { "id": 350, "name": "E1M2 - Time Bomb of the Ancients [NE]", "pos": ["E1M2",64,4136,-256], "keys": [] }
+AP-CHECK { "id": 355, "name": "E1M2 - Wand Crystals [E]", "pos": ["E1M2",64,4816,-256], "keys": [] }
+AP-CHECK { "id": 323, "name": "E1M2 - Flame Orbs [-360,4480]", "pos": ["E1M2",-360,4480,-256], "keys": [] }
+AP-CHECK { "id": 324, "name": "E1M2 - Flame Orbs [-384,4480]", "pos": ["E1M2",-384,4480,-256], "keys": [] }
+AP-CHECK { "id": 325, "name": "E1M2 - Flame Orbs [-408,4480]", "pos": ["E1M2",-408,4480,-256], "keys": [] }
+AP-CHECK { "id": 320, "name": "E1M2 - Flame Orbs [-192,4144]", "pos": ["E1M2",-192,4144,-252], "keys": [] }
+AP-CHECK { "id": 277, "name": "E1M2 - Crystal Vial [-384,3752]", "pos": ["E1M2",-384,3752,-256], "keys": [] }
+AP-CHECK { "id": 279, "name": "E1M2 - Crystal Vial [-640,4480]", "pos": ["E1M2",-640,4480,-252], "keys": [] }
+AP-CHECK { "id": 243, "name": "E1M2 - Bag of Holding", "pos": ["E1M2",-1216,3900,-128], "keys": [] }
+AP-CHECK { "id": 347, "name": "E1M2 - Secret 2387", "pos": ["E1M2","secret","sector",2387], "keys": [] }
+AP-CHECK { "id": 244, "name": "E1M2 - Claw Orbs [-1008,4960]", "pos": ["E1M2",-1008,4960,-256], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 245, "name": "E1M2 - Claw Orbs [-1040,4968]", "pos": ["E1M2",-1040,4968,-256], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 275, "name": "E1M2 - Crystal Vial [-1504,4952]", "pos": ["E1M2",-1504,4952,-256], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 299, "name": "E1M2 - Ethereal Arrows [-1568,4856]", "pos": ["E1M2",-1568,4856,-256], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 343, "name": "E1M2 - Quartz Flask [W]", "pos": ["E1M2",-1256,4808,-256], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 302, "name": "E1M2 - Ethereal Arrows [-1688,4704]", "pos": ["E1M2",-1688,4704,-320], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 256, "name": "E1M2 - Claw Orbs [-1656,4704]", "pos": ["E1M2",-1656,4704,-320], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 255, "name": "E1M2 - Claw Orbs [-1624,4704]", "pos": ["E1M2",-1624,4704,-320], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 257, "name": "E1M2 - Claw Orbs [-2056,4984]", "pos": ["E1M2",-2056,4984,-296], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 258, "name": "E1M2 - Claw Orbs [-2112,4912]", "pos": ["E1M2",-2112,4912,-280], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 259, "name": "E1M2 - Claw Orbs [-2200,4880]", "pos": ["E1M2",-2200,4880,-264], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 260, "name": "E1M2 - Claw Orbs [-2288,4912]", "pos": ["E1M2",-2288,4912,-248], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 261, "name": "E1M2 - Claw Orbs [-2344,4984]", "pos": ["E1M2",-2344,4984,-232], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 298, "name": "E1M2 - Ethereal Arrows [-1334,5179]", "pos": ["E1M2",-1334,5179,-312], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 296, "name": "E1M2 - Ethereal Arrows [-1238,5302]", "pos": ["E1M2",-1238,5302,-312], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 303, "name": "E1M2 - Ethereal Arrows [-2384,5344]", "pos": ["E1M2",-2384,5344,-216], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 304, "name": "E1M2 - Ethereal Arrows [-2384,5664]", "pos": ["E1M2",-2384,5664,-216], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 321, "name": "E1M2 - Flame Orbs [-2440,5776]", "pos": ["E1M2",-2440,5776,-216], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 322, "name": "E1M2 - Flame Orbs [-2912,5784]", "pos": ["E1M2",-2912,5784,-216], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 354, "name": "E1M2 - Torch", "pos": ["E1M2",-1712,5432,-272], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 307, "name": "E1M2 - Ethereal Arrows [-848,6192]", "pos": ["E1M2",-848,6192,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 345, "name": "E1M2 - Quiver of Ethereal Arrows [NW]", "pos": ["E1M2",-864,6240,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 308, "name": "E1M2 - Ethereal Arrows [-880,6288]", "pos": ["E1M2",-880,6288,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 316, "name": "E1M2 - Flame Orbs [-1312,6632]", "pos": ["E1M2",-1312,6632,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 336, "name": "E1M2 - Inferno Orb", "pos": ["E1M2",-1344,6632,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 317, "name": "E1M2 - Flame Orbs [-1344,6632]", "pos": ["E1M2",-1344,6632,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 318, "name": "E1M2 - Flame Orbs [-1376,6632]", "pos": ["E1M2",-1376,6632,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 289, "name": "E1M2 - Energy Orb [-1832,6248]", "pos": ["E1M2",-1832,6248,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 290, "name": "E1M2 - Energy Orb [-1864,6136]", "pos": ["E1M2",-1864,6136,-136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 274, "name": "E1M2 - Crystal Vial [-1344,6176]", "pos": ["E1M2",-1344,6176,-248], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 249, "name": "E1M2 - Claw Orbs [-1264,6132]", "pos": ["E1M2",-1264,6132,-248], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 335, "name": "E1M2 - Green Key", "pos": ["E1M2",-1344,6080,-120], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 339, "name": "E1M2 - Quartz Flask [NW]", "pos": ["E1M2",-1344,5984,-248], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 248, "name": "E1M2 - Claw Orbs [-1264,6028]", "pos": ["E1M2",-1264,6028,-248], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 332, "name": "E1M2 - Flame Orbs [Center]", "pos": ["E1M2",-1608,5552,-264], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 271, "name": "E1M2 - Crystal Vial [-1088,5552]", "pos": ["E1M2",-1088,5552,-264], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 313, "name": "E1M2 - Ethereal Arrows [W]", "pos": ["E1M2",-2884,5012,-216], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 262, "name": "E1M2 - Claw Orbs [-2592,4668]", "pos": ["E1M2",-2592,4668,-152], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 286, "name": "E1M2 - Crystal Vial [W]", "pos": ["E1M2",-2736,4668,-152], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 263, "name": "E1M2 - Claw Orbs [-2872,4668]", "pos": ["E1M2",-2872,4668,-152], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 315, "name": "E1M2 - Exit", "pos": ["E1M2","exit"], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 466, "name": "E1M3 - Wand Crystals [-3192,-1208]", "pos": ["E1M3",-3192,-1208,8], "keys": [] }
+AP-CHECK { "id": 465, "name": "E1M3 - Wand Crystals [-3096,-1352]", "pos": ["E1M3",-3096,-1352,8], "keys": [] }
+AP-CHECK { "id": 386, "name": "E1M3 - Crystal Vial [-2848,-1184]", "pos": ["E1M3",-2848,-1184,8], "keys": [] }
+AP-CHECK { "id": 387, "name": "E1M3 - Crystal Vial [-2848,-1376]", "pos": ["E1M3",-2848,-1376,8], "keys": [] }
+AP-CHECK { "id": 410, "name": "E1M3 - Ethereal Arrows [-2560,-1344]", "pos": ["E1M3",-2560,-1344,8], "keys": [] }
+AP-CHECK { "id": 420, "name": "E1M3 - Ethereal Crossbow", "pos": ["E1M3",-2560,-1280,8], "keys": [] }
+AP-CHECK { "id": 409, "name": "E1M3 - Ethereal Arrows [-2560,-1216]", "pos": ["E1M3",-2560,-1216,8], "keys": [] }
+AP-CHECK { "id": 412, "name": "E1M3 - Ethereal Arrows [-2912,-1440]", "pos": ["E1M3",-2912,-1440,8], "keys": [] }
+AP-CHECK { "id": 438, "name": "E1M3 - Mace Spheres [W]", "pos": ["E1M3",-2784,-1440,8], "keys": [] }
+AP-CHECK { "id": 464, "name": "E1M3 - Wand Crystals [-2912,-1120]", "pos": ["E1M3",-2912,-1120,8], "keys": [] }
+AP-CHECK { "id": 383, "name": "E1M3 - Crystal Vial [-2272,-1376]", "pos": ["E1M3",-2272,-1376,8], "keys": [] }
+AP-CHECK { "id": 382, "name": "E1M3 - Crystal Vial [-2272,-1184]", "pos": ["E1M3",-2272,-1184,8], "keys": [] }
+AP-CHECK { "id": 366, "name": "E1M3 - Claw Orbs [-2336,-1120]", "pos": ["E1M3",-2336,-1120,8], "keys": [] }
+AP-CHECK { "id": 406, "name": "E1M3 - Ethereal Arrows [-2208,-1120]", "pos": ["E1M3",-2208,-1120,8], "keys": [] }
+AP-CHECK { "id": 470, "name": "E1M3 - Wand Crystals [S]", "pos": ["E1M3",-2208,-1440,8], "keys": [] }
+AP-CHECK { "id": 434, "name": "E1M3 - Hellstaff Runes [SW]", "pos": ["E1M3",-2336,-1440,8], "keys": [] }
+AP-CHECK { "id": 446, "name": "E1M3 - Quiver of Ethereal Arrows [-2336,-768]", "pos": ["E1M3",-2336,-768,-64], "keys": [] }
+AP-CHECK { "id": 407, "name": "E1M3 - Ethereal Arrows [-2336,-768]", "pos": ["E1M3",-2336,-768,-64], "keys": [] }
+AP-CHECK { "id": 457, "name": "E1M3 - Silver Shield", "pos": ["E1M3",-1792,-1280,-24], "keys": [] }
+AP-CHECK { "id": 380, "name": "E1M3 - Crystal Vial [-1800,-944]", "pos": ["E1M3",-1800,-944,-24], "keys": [] }
+AP-CHECK { "id": 399, "name": "E1M3 - Energy Orb [SW]", "pos": ["E1M3",-2592,-576,-16], "keys": [] }
+AP-CHECK { "id": 368, "name": "E1M3 - Claw Orbs [-2592,-576]", "pos": ["E1M3",-2592,-576,-16], "keys": [] }
+AP-CHECK { "id": 385, "name": "E1M3 - Crystal Vial [-2464,-264]", "pos": ["E1M3",-2464,-264,-64], "keys": [] }
+AP-CHECK { "id": 448, "name": "E1M3 - Quiver of Ethereal Arrows [Center]", "pos": ["E1M3",-2464,-312,-64], "keys": [] }
+AP-CHECK { "id": 418, "name": "E1M3 - Ethereal Arrows [NW]", "pos": ["E1M3",-2464,-312,-64], "keys": [] }
+AP-CHECK { "id": 469, "name": "E1M3 - Wand Crystals [Center]", "pos": ["E1M3",-2936,-384,-64], "keys": [] }
+AP-CHECK { "id": 445, "name": "E1M3 - Quartz Flask [W]", "pos": ["E1M3",-3200,-512,-64], "keys": [] }
+AP-CHECK { "id": 423, "name": "E1M3 - Gauntlets of the Necromancer", "pos": ["E1M3",-3456,-640,-64], "keys": [] }
+AP-CHECK { "id": 452, "name": "E1M3 - Secret 129", "pos": ["E1M3","secret","sector",129], "keys": [] }
+AP-CHECK { "id": 358, "name": "E1M3 - Bag of Holding", "pos": ["E1M3",-2936,-512,-64], "keys": [] }
+AP-CHECK { "id": 413, "name": "E1M3 - Ethereal Arrows [-3072,-640]", "pos": ["E1M3",-3072,-640,-64], "keys": [] }
+AP-CHECK { "id": 435, "name": "E1M3 - Hellstaff Runes [W]", "pos": ["E1M3",-3456,-384,-64], "keys": [] }
+AP-CHECK { "id": 378, "name": "E1M3 - Crystal Vial [-1432,-1376]", "pos": ["E1M3",-1432,-1376,32], "keys": [] }
+AP-CHECK { "id": 400, "name": "E1M3 - Energy Orb [S]", "pos": ["E1M3",-1472,-1448,32], "keys": [] }
+AP-CHECK { "id": 360, "name": "E1M3 - Claw Orbs [-1472,-1448]", "pos": ["E1M3",-1472,-1448,32], "keys": [] }
+AP-CHECK { "id": 379, "name": "E1M3 - Crystal Vial [-1432,-1560]", "pos": ["E1M3",-1432,-1560,32], "keys": [] }
+AP-CHECK { "id": 442, "name": "E1M3 - Quartz Flask [Center]", "pos": ["E1M3",-1120,-1336,-64], "keys": [] }
+AP-CHECK { "id": 462, "name": "E1M3 - Wand Crystals [-1176,464]", "pos": ["E1M3",-1176,464,-56], "keys": [] }
+AP-CHECK { "id": 394, "name": "E1M3 - Crystal Vial [N]", "pos": ["E1M3",-1328,392,-56], "keys": [] }
+AP-CHECK { "id": 463, "name": "E1M3 - Wand Crystals [-1488,320]", "pos": ["E1M3",-1488,320,-56], "keys": [] }
+AP-CHECK { "id": 401, "name": "E1M3 - Ethereal Arrows [-1552,-8]", "pos": ["E1M3",-1552,-8,-48], "keys": [] }
+AP-CHECK { "id": 404, "name": "E1M3 - Ethereal Arrows [-1696,40]", "pos": ["E1M3",-1696,40,-48], "keys": [] }
+AP-CHECK { "id": 449, "name": "E1M3 - Quiver of Ethereal Arrows [NE]", "pos": ["E1M3",-1464,1600,0], "keys": [] }
+AP-CHECK { "id": 377, "name": "E1M3 - Crystal Geode", "pos": ["E1M3",-1536,1696,0], "keys": [] }
+AP-CHECK { "id": 439, "name": "E1M3 - Morph Ovum", "pos": ["E1M3",-1600,1696,0], "keys": [] }
+AP-CHECK { "id": 398, "name": "E1M3 - Energy Orb [N]", "pos": ["E1M3",-1664,1696,0], "keys": [] }
+AP-CHECK { "id": 424, "name": "E1M3 - Greater Runes [N]", "pos": ["E1M3",-1736,1600,0], "keys": [] }
+AP-CHECK { "id": 455, "name": "E1M3 - Secret 883", "pos": ["E1M3","secret","sector",883], "keys": [] }
+AP-CHECK { "id": 441, "name": "E1M3 - Phoenix Rod", "pos": ["E1M3",-1600,1776,0], "keys": [] }
+AP-CHECK { "id": 359, "name": "E1M3 - Blue Key", "pos": ["E1M3",-2304,-648,0], "keys": [] }
+AP-CHECK { "id": 381, "name": "E1M3 - Crystal Vial [-1984,-680]", "pos": ["E1M3",-1984,-680,-24], "keys": [] }
+AP-CHECK { "id": 427, "name": "E1M3 - Hellstaff", "pos": ["E1M3",-1616,-432,0], "keys": [] }
+AP-CHECK { "id": 361, "name": "E1M3 - Claw Orbs [-1544,-600]", "pos": ["E1M3",-1544,-600,-8], "keys": [] }
+AP-CHECK { "id": 430, "name": "E1M3 - Hellstaff Runes [Center]", "pos": ["E1M3",-1528,-792,0], "keys": [] }
+AP-CHECK { "id": 426, "name": "E1M3 - Greater Runes [S]", "pos": ["E1M3",-1528,-792,0], "keys": [] }
+AP-CHECK { "id": 403, "name": "E1M3 - Ethereal Arrows [-1696,-592]", "pos": ["E1M3",-1696,-592,-8], "keys": [] }
+AP-CHECK { "id": 362, "name": "E1M3 - Claw Orbs [-1768,-352]", "pos": ["E1M3",-1768,-352,0], "keys": [] }
+AP-CHECK { "id": 405, "name": "E1M3 - Ethereal Arrows [-1952,-416]", "pos": ["E1M3",-1952,-416,-8], "keys": [] }
+AP-CHECK { "id": 364, "name": "E1M3 - Claw Orbs [-2008,-312]", "pos": ["E1M3",-2008,-312,-8], "keys": [] }
+AP-CHECK { "id": 432, "name": "E1M3 - Hellstaff Runes [NW]", "pos": ["E1M3",-2136,-320,0], "keys": [] }
+AP-CHECK { "id": 425, "name": "E1M3 - Greater Runes [SW]", "pos": ["E1M3",-2136,-320,0], "keys": [] }
+AP-CHECK { "id": 447, "name": "E1M3 - Quiver of Ethereal Arrows [-2592,-440]", "pos": ["E1M3",-2592,-440,-16], "keys": [] }
+AP-CHECK { "id": 411, "name": "E1M3 - Ethereal Arrows [-2592,-440]", "pos": ["E1M3",-2592,-440,-16], "keys": [] }
+AP-CHECK { "id": 367, "name": "E1M3 - Claw Orbs [-2344,-88]", "pos": ["E1M3",-2344,-88,64], "keys": [] }
+AP-CHECK { "id": 384, "name": "E1M3 - Crystal Vial [-2304,-40]", "pos": ["E1M3",-2304,-40,64], "keys": [] }
+AP-CHECK { "id": 365, "name": "E1M3 - Claw Orbs [-2264,-88]", "pos": ["E1M3",-2264,-88,64], "keys": [] }
+AP-CHECK { "id": 468, "name": "E1M3 - Wand Crystals [-4000,-888]", "pos": ["E1M3",-4000,-888,120], "keys": [] }
+AP-CHECK { "id": 451, "name": "E1M3 - Quiver of Ethereal Arrows [SW]", "pos": ["E1M3",-3960,-960,120], "keys": [] }
+AP-CHECK { "id": 414, "name": "E1M3 - Ethereal Arrows [-3960,-960]", "pos": ["E1M3",-3960,-960,120], "keys": [] }
+AP-CHECK { "id": 467, "name": "E1M3 - Wand Crystals [-3872,-960]", "pos": ["E1M3",-3872,-960,120], "keys": [] }
+AP-CHECK { "id": 369, "name": "E1M3 - Claw Orbs [-3768,-344]", "pos": ["E1M3",-3768,-344,104], "keys": [] }
+AP-CHECK { "id": 370, "name": "E1M3 - Claw Orbs [-3832,-264]", "pos": ["E1M3",-3832,-264,104], "keys": [] }
+AP-CHECK { "id": 371, "name": "E1M3 - Claw Orbs [-3912,-240]", "pos": ["E1M3",-3912,-240,104], "keys": [] }
+AP-CHECK { "id": 397, "name": "E1M3 - Dragon Claw", "pos": ["E1M3",-4040,-312,108], "keys": [] }
+AP-CHECK { "id": 460, "name": "E1M3 - Time Bomb of the Ancients [NW]", "pos": ["E1M3",-4160,-624,104], "keys": [] }
+AP-CHECK { "id": 388, "name": "E1M3 - Crystal Vial [-4208,-680]", "pos": ["E1M3",-4208,-680,104], "keys": [] }
+AP-CHECK { "id": 461, "name": "E1M3 - Time Bomb of the Ancients [W]", "pos": ["E1M3",-4160,-736,104], "keys": [] }
+AP-CHECK { "id": 454, "name": "E1M3 - Secret 545", "pos": ["E1M3","secret","sector",545], "keys": [] }
+AP-CHECK { "id": 456, "name": "E1M3 - Shadowsphere", "pos": ["E1M3",-3080,-968,40], "keys": [] }
+AP-CHECK { "id": 450, "name": "E1M3 - Quiver of Ethereal Arrows [SE]", "pos": ["E1M3",-1560,-1320,-8], "keys": [] }
+AP-CHECK { "id": 459, "name": "E1M3 - Time Bomb of the Ancients [-2608,-1504]", "pos": ["E1M3",-2608,-1504,4], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 458, "name": "E1M3 - Time Bomb of the Ancients [-2512,-1504]", "pos": ["E1M3",-2512,-1504,4], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 444, "name": "E1M3 - Quartz Flask [SW]", "pos": ["E1M3",-3032,-1952,-72], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 396, "name": "E1M3 - Crystal Vial [SW]", "pos": ["E1M3",-3032,-1952,-72], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 453, "name": "E1M3 - Secret 1458", "pos": ["E1M3","secret","sector",1458], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 440, "name": "E1M3 - Mystic Urn", "pos": ["E1M3",-2984,-1776,-72], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 431, "name": "E1M3 - Hellstaff Runes [E]", "pos": ["E1M3",1192,-456,93], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 415, "name": "E1M3 - Ethereal Arrows [1104,184]", "pos": ["E1M3",1104,184,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 373, "name": "E1M3 - Claw Orbs [1016,248]", "pos": ["E1M3",1016,248,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 443, "name": "E1M3 - Quartz Flask [NE]", "pos": ["E1M3",296,224,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 393, "name": "E1M3 - Crystal Vial [NE]", "pos": ["E1M3",296,224,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 428, "name": "E1M3 - Hellstaff Runes [16,472]", "pos": ["E1M3",16,472,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 372, "name": "E1M3 - Claw Orbs [-96,440]", "pos": ["E1M3",-96,440,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 402, "name": "E1M3 - Ethereal Arrows [-160,-120]", "pos": ["E1M3",-160,-120,224], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 408, "name": "E1M3 - Ethereal Arrows [-240,-1296]", "pos": ["E1M3",-240,-1296,112], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 376, "name": "E1M3 - Claw Orbs [SE]", "pos": ["E1M3",-136,-1872,112], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 389, "name": "E1M3 - Crystal Vial [192,-1376]", "pos": ["E1M3",192,-1376,92], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 433, "name": "E1M3 - Hellstaff Runes [SE]", "pos": ["E1M3",1000,-2096,104], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 395, "name": "E1M3 - Crystal Vial [SE]", "pos": ["E1M3",1088,-2152,120], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 419, "name": "E1M3 - Ethereal Arrows [SE]", "pos": ["E1M3",1184,-2024,136], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 363, "name": "E1M3 - Claw Orbs [-184,-728]", "pos": ["E1M3",-184,-728,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 417, "name": "E1M3 - Ethereal Arrows [8,-520]", "pos": ["E1M3",8,-520,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 429, "name": "E1M3 - Hellstaff Runes [160,-224]", "pos": ["E1M3",160,-224,160], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 374, "name": "E1M3 - Claw Orbs [160,-96]", "pos": ["E1M3",160,-96,160], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 416, "name": "E1M3 - Ethereal Arrows [352,96]", "pos": ["E1M3",352,96,160], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 375, "name": "E1M3 - Claw Orbs [480,96]", "pos": ["E1M3",480,96,160], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 471, "name": "E1M3 - Yellow Key", "pos": ["E1M3",832,96,248], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 437, "name": "E1M3 - Mace Spheres [704,0]", "pos": ["E1M3",704,0,112], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 392, "name": "E1M3 - Crystal Vial [704,-72]", "pos": ["E1M3",704,-72,104], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 390, "name": "E1M3 - Crystal Vial [704,-120]", "pos": ["E1M3",704,-120,104], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 422, "name": "E1M3 - Firemace", "pos": ["E1M3",448,-192,88], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 436, "name": "E1M3 - Mace Spheres [704,-320]", "pos": ["E1M3",704,-320,112], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 391, "name": "E1M3 - Crystal Vial [704,-368]", "pos": ["E1M3",704,-368,112], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 421, "name": "E1M3 - Exit", "pos": ["E1M3","exit"], "keys": ["KeyBlue", "KeyYellow"] }
+AP-CHECK { "id": 589, "name": "E1M4 - Wand Crystals [1888,2544]", "pos": ["E1M4",1888,2544,80], "keys": [] }
+AP-CHECK { "id": 590, "name": "E1M4 - Wand Crystals [1960,2600]", "pos": ["E1M4",1960,2600,80], "keys": [] }
+AP-CHECK { "id": 591, "name": "E1M4 - Wand Crystals [2056,2632]", "pos": ["E1M4",2056,2632,80], "keys": [] }
+AP-CHECK { "id": 476, "name": "E1M4 - Claw Orbs [2328,2400]", "pos": ["E1M4",2328,2400,64], "keys": [] }
+AP-CHECK { "id": 477, "name": "E1M4 - Claw Orbs [2392,2360]", "pos": ["E1M4",2392,2360,64], "keys": [] }
+AP-CHECK { "id": 523, "name": "E1M4 - Ethereal Arrows [2520,2352]", "pos": ["E1M4",2520,2352,64], "keys": [] }
+AP-CHECK { "id": 522, "name": "E1M4 - Ethereal Arrows [2456,2056]", "pos": ["E1M4",2456,2056,16], "keys": [] }
+AP-CHECK { "id": 588, "name": "E1M4 - Torch", "pos": ["E1M4",2600,1752,40], "keys": [] }
+AP-CHECK { "id": 496, "name": "E1M4 - Crystal Geode [SW]", "pos": ["E1M4",3216,2768,48], "keys": [] }
+AP-CHECK { "id": 479, "name": "E1M4 - Claw Orbs [2800,3032]", "pos": ["E1M4",2800,3032,32], "keys": [] }
+AP-CHECK { "id": 478, "name": "E1M4 - Claw Orbs [2784,3112]", "pos": ["E1M4",2784,3112,32], "keys": [] }
+AP-CHECK { "id": 480, "name": "E1M4 - Claw Orbs [2864,3128]", "pos": ["E1M4",2864,3128,32], "keys": [] }
+AP-CHECK { "id": 500, "name": "E1M4 - Crystal Vial [3768,2256]", "pos": ["E1M4",3768,2256,-8], "keys": [] }
+AP-CHECK { "id": 499, "name": "E1M4 - Crystal Vial [3720,2096]", "pos": ["E1M4",3720,2096,-8], "keys": [] }
+AP-CHECK { "id": 539, "name": "E1M4 - Ethereal Crossbow", "pos": ["E1M4",4000,2536,56], "keys": [] }
+AP-CHECK { "id": 525, "name": "E1M4 - Ethereal Arrows [3904,2544]", "pos": ["E1M4",3904,2544,56], "keys": [] }
+AP-CHECK { "id": 526, "name": "E1M4 - Ethereal Arrows [4096,2576]", "pos": ["E1M4",4096,2576,56], "keys": [] }
+AP-CHECK { "id": 524, "name": "E1M4 - Ethereal Arrows [3688,3032]", "pos": ["E1M4",3688,3032,64], "keys": [] }
+AP-CHECK { "id": 552, "name": "E1M4 - Hellstaff Runes [3696,3480]", "pos": ["E1M4",3696,3480,96], "keys": [] }
+AP-CHECK { "id": 518, "name": "E1M4 - Energy Orb [3632,3536]", "pos": ["E1M4",3632,3536,96], "keys": [] }
+AP-CHECK { "id": 549, "name": "E1M4 - Hellstaff Runes [3568,3584]", "pos": ["E1M4",3568,3584,96], "keys": [] }
+AP-CHECK { "id": 498, "name": "E1M4 - Crystal Vial [3200,3296]", "pos": ["E1M4",3200,3296,96], "keys": [] }
+AP-CHECK { "id": 577, "name": "E1M4 - Silver Shield", "pos": ["E1M4",3200,3400,96], "keys": [] }
+AP-CHECK { "id": 497, "name": "E1M4 - Crystal Vial [3104,3488]", "pos": ["E1M4",3104,3488,96], "keys": [] }
+AP-CHECK { "id": 519, "name": "E1M4 - Energy Orb [3896,3424]", "pos": ["E1M4",3896,3424,96], "keys": [] }
+AP-CHECK { "id": 562, "name": "E1M4 - Mace Spheres [N]", "pos": ["E1M4",4568,3224,32], "keys": [] }
+AP-CHECK { "id": 495, "name": "E1M4 - Crystal Geode [NE]", "pos": ["E1M4",4176,3560,24], "keys": [] }
+AP-CHECK { "id": 566, "name": "E1M4 - Quartz Flask [N]", "pos": ["E1M4",4712,3512,56], "keys": [] }
+AP-CHECK { "id": 579, "name": "E1M4 - Time Bomb of the Ancients [3280,3056]", "pos": ["E1M4",3280,3056,88], "keys": [] }
+AP-CHECK { "id": 578, "name": "E1M4 - Time Bomb of the Ancients [3176,3104]", "pos": ["E1M4",3176,3104,88], "keys": [] }
+AP-CHECK { "id": 513, "name": "E1M4 - Dragon Claw [NW]", "pos": ["E1M4",2488,3552,-32], "keys": [] }
+AP-CHECK { "id": 516, "name": "E1M4 - Energy Orb [2528,3496]", "pos": ["E1M4",2528,3496,-32], "keys": [] }
+AP-CHECK { "id": 517, "name": "E1M4 - Energy Orb [2600,3480]", "pos": ["E1M4",2600,3480,-32], "keys": [] }
+AP-CHECK { "id": 474, "name": "E1M4 - Claw Orbs [1968,3088]", "pos": ["E1M4",1968,3088,-8], "keys": [] }
+AP-CHECK { "id": 475, "name": "E1M4 - Claw Orbs [2032,3048]", "pos": ["E1M4",2032,3048,-8], "keys": [] }
+AP-CHECK { "id": 558, "name": "E1M4 - Mace Spheres [2824,1856]", "pos": ["E1M4",2824,1856,-8], "keys": [] }
+AP-CHECK { "id": 559, "name": "E1M4 - Mace Spheres [2896,1984]", "pos": ["E1M4",2896,1984,-8], "keys": [] }
+AP-CHECK { "id": 569, "name": "E1M4 - Quartz Flask [W]", "pos": ["E1M4",2712,2048,-8], "keys": [] }
+AP-CHECK { "id": 481, "name": "E1M4 - Claw Orbs [3904,2128]", "pos": ["E1M4",3904,2128,-120], "keys": [] }
+AP-CHECK { "id": 482, "name": "E1M4 - Claw Orbs [3952,2248]", "pos": ["E1M4",3952,2248,-120], "keys": [] }
+AP-CHECK { "id": 483, "name": "E1M4 - Claw Orbs [3992,2168]", "pos": ["E1M4",3992,2168,-120], "keys": [] }
+AP-CHECK { "id": 484, "name": "E1M4 - Claw Orbs [4072,2080]", "pos": ["E1M4",4072,2080,-120], "keys": [] }
+AP-CHECK { "id": 485, "name": "E1M4 - Claw Orbs [4072,2240]", "pos": ["E1M4",4072,2240,-120], "keys": [] }
+AP-CHECK { "id": 501, "name": "E1M4 - Crystal Vial [4912,2752]", "pos": ["E1M4",4912,2752,16], "keys": [] }
+AP-CHECK { "id": 594, "name": "E1M4 - Wand Crystals [4656,2464]", "pos": ["E1M4",4656,2464,32], "keys": [] }
+AP-CHECK { "id": 593, "name": "E1M4 - Wand Crystals [4632,2560]", "pos": ["E1M4",4632,2560,32], "keys": [] }
+AP-CHECK { "id": 581, "name": "E1M4 - Time Bomb of the Ancients [4552,2840]", "pos": ["E1M4",4552,2840,32], "keys": [] }
+AP-CHECK { "id": 580, "name": "E1M4 - Time Bomb of the Ancients [4496,2608]", "pos": ["E1M4",4496,2608,32], "keys": [] }
+AP-CHECK { "id": 502, "name": "E1M4 - Crystal Vial [4952,2560]", "pos": ["E1M4",4952,2560,16], "keys": [] }
+AP-CHECK { "id": 494, "name": "E1M4 - Claw Orbs [NE]", "pos": ["E1M4",4840,2224,8], "keys": [] }
+AP-CHECK { "id": 486, "name": "E1M4 - Claw Orbs [4776,2168]", "pos": ["E1M4",4776,2168,8], "keys": [] }
+AP-CHECK { "id": 570, "name": "E1M4 - Quiver of Ethereal Arrows [N]", "pos": ["E1M4",4432,2760,56], "keys": [] }
+AP-CHECK { "id": 530, "name": "E1M4 - Ethereal Arrows [4432,2760]", "pos": ["E1M4",4432,2760,56], "keys": [] }
+AP-CHECK { "id": 538, "name": "E1M4 - Ethereal Arrows [NE]", "pos": ["E1M4",5416,3072,68], "keys": [] }
+AP-CHECK { "id": 508, "name": "E1M4 - Crystal Vial [5384,3216]", "pos": ["E1M4",5384,3216,68], "keys": [] }
+AP-CHECK { "id": 532, "name": "E1M4 - Ethereal Arrows [5304,3192]", "pos": ["E1M4",5304,3192,68], "keys": [] }
+AP-CHECK { "id": 506, "name": "E1M4 - Crystal Vial [5200,3208]", "pos": ["E1M4",5200,3208,68], "keys": [] }
+AP-CHECK { "id": 531, "name": "E1M4 - Ethereal Arrows [5224,3104]", "pos": ["E1M4",5224,3104,68], "keys": [] }
+AP-CHECK { "id": 574, "name": "E1M4 - Secret 275", "pos": ["E1M4","secret","sector",275], "keys": [] }
+AP-CHECK { "id": 564, "name": "E1M4 - Map Scroll", "pos": ["E1M4",5288,3504,56], "keys": [] }
+AP-CHECK { "id": 545, "name": "E1M4 - Flame Orbs [NW]", "pos": ["E1M4",3840,1488,-144], "keys": [] }
+AP-CHECK { "id": 527, "name": "E1M4 - Ethereal Arrows [4168,1040]", "pos": ["E1M4",4168,1040,-144], "keys": [] }
+AP-CHECK { "id": 528, "name": "E1M4 - Ethereal Arrows [4272,1032]", "pos": ["E1M4",4272,1032,-144], "keys": [] }
+AP-CHECK { "id": 529, "name": "E1M4 - Ethereal Arrows [4368,1040]", "pos": ["E1M4",4368,1040,-144], "keys": [] }
+AP-CHECK { "id": 592, "name": "E1M4 - Wand Crystals [4496,1392]", "pos": ["E1M4",4496,1392,-152], "keys": [] }
+AP-CHECK { "id": 507, "name": "E1M4 - Crystal Vial [5256,1336]", "pos": ["E1M4",5256,1336,-224], "keys": [] }
+AP-CHECK { "id": 584, "name": "E1M4 - Time Bomb of the Ancients [5376,1752]", "pos": ["E1M4",5376,1752,-232], "keys": [] }
+AP-CHECK { "id": 583, "name": "E1M4 - Time Bomb of the Ancients [5248,1792]", "pos": ["E1M4",5248,1792,-232], "keys": [] }
+AP-CHECK { "id": 582, "name": "E1M4 - Time Bomb of the Ancients [5136,1880]", "pos": ["E1M4",5136,1880,-232], "keys": [] }
+AP-CHECK { "id": 595, "name": "E1M4 - Wand Crystals [4808,1008]", "pos": ["E1M4",4808,1008,-144], "keys": [] }
+AP-CHECK { "id": 555, "name": "E1M4 - Hellstaff Runes [W]", "pos": ["E1M4",3264,1104,-152], "keys": [] }
+AP-CHECK { "id": 548, "name": "E1M4 - Hellstaff Runes [3248,968]", "pos": ["E1M4",3248,968,-152], "keys": [] }
+AP-CHECK { "id": 546, "name": "E1M4 - Flame Orbs [W]", "pos": ["E1M4",3936,280,-144], "keys": [] }
+AP-CHECK { "id": 550, "name": "E1M4 - Hellstaff Runes [3608,16]", "pos": ["E1M4",3608,16,-144], "keys": [] }
+AP-CHECK { "id": 568, "name": "E1M4 - Quartz Flask [SW]", "pos": ["E1M4",3448,536,-144], "keys": [] }
+AP-CHECK { "id": 551, "name": "E1M4 - Hellstaff Runes [3672,8]", "pos": ["E1M4",3672,8,-144], "keys": [] }
+AP-CHECK { "id": 557, "name": "E1M4 - Hellstaff [SW]", "pos": ["E1M4",3720,56,-144], "keys": [] }
+AP-CHECK { "id": 515, "name": "E1M4 - Enchanted Shield", "pos": ["E1M4",3768,168,-144], "keys": [] }
+AP-CHECK { "id": 575, "name": "E1M4 - Secret 817", "pos": ["E1M4","secret","sector",817], "keys": [] }
+AP-CHECK { "id": 571, "name": "E1M4 - Quiver of Ethereal Arrows [S]", "pos": ["E1M4",4744,768,-152], "keys": [] }
+AP-CHECK { "id": 520, "name": "E1M4 - Energy Orb [4960,224]", "pos": ["E1M4",4960,224,0], "keys": [] }
+AP-CHECK { "id": 505, "name": "E1M4 - Crystal Vial [5168,224]", "pos": ["E1M4",5168,224,0], "keys": [] }
+AP-CHECK { "id": 503, "name": "E1M4 - Crystal Vial [4960,16]", "pos": ["E1M4",4960,16,0], "keys": [] }
+AP-CHECK { "id": 472, "name": "E1M4 - Bag of Holding", "pos": ["E1M4",4152,-160,-144], "keys": [] }
+AP-CHECK { "id": 596, "name": "E1M4 - Wand Crystals [SE]", "pos": ["E1M4",4120,176,-144], "keys": [] }
+AP-CHECK { "id": 487, "name": "E1M4 - Claw Orbs [5344,-160]", "pos": ["E1M4",5344,-160,0], "keys": [] }
+AP-CHECK { "id": 514, "name": "E1M4 - Dragon Claw [SE]", "pos": ["E1M4",5408,-224,0], "keys": [] }
+AP-CHECK { "id": 490, "name": "E1M4 - Claw Orbs [5472,-288]", "pos": ["E1M4",5472,-288,0], "keys": [] }
+AP-CHECK { "id": 489, "name": "E1M4 - Claw Orbs [5464,-160]", "pos": ["E1M4",5464,-160,0], "keys": [] }
+AP-CHECK { "id": 488, "name": "E1M4 - Claw Orbs [5344,-288]", "pos": ["E1M4",5344,-288,0], "keys": [] }
+AP-CHECK { "id": 547, "name": "E1M4 - Greater Runes", "pos": ["E1M4",5832,208,48], "keys": [] }
+AP-CHECK { "id": 537, "name": "E1M4 - Ethereal Arrows [6464,576]", "pos": ["E1M4",6464,576,-48], "keys": [] }
+AP-CHECK { "id": 491, "name": "E1M4 - Claw Orbs [6432,896]", "pos": ["E1M4",6432,896,-40], "keys": [] }
+AP-CHECK { "id": 533, "name": "E1M4 - Ethereal Arrows [5528,1408]", "pos": ["E1M4",5528,1408,-32], "keys": [] }
+AP-CHECK { "id": 576, "name": "E1M4 - Secret 90", "pos": ["E1M4","secret","sector",90], "keys": [] }
+AP-CHECK { "id": 565, "name": "E1M4 - Mystic Urn", "pos": ["E1M4",5216,1976,-136], "keys": [] }
+AP-CHECK { "id": 536, "name": "E1M4 - Ethereal Arrows [6408,488]", "pos": ["E1M4",6408,488,-48], "keys": [] }
+AP-CHECK { "id": 492, "name": "E1M4 - Claw Orbs [6688,1088]", "pos": ["E1M4",6688,1088,-56], "keys": [] }
+AP-CHECK { "id": 493, "name": "E1M4 - Claw Orbs [6704,984]", "pos": ["E1M4",6704,984,-56], "keys": [] }
+AP-CHECK { "id": 553, "name": "E1M4 - Hellstaff Runes [6880,1232]", "pos": ["E1M4",6880,1232,-56], "keys": [] }
+AP-CHECK { "id": 554, "name": "E1M4 - Hellstaff Runes [6968,1232]", "pos": ["E1M4",6968,1232,-56], "keys": [] }
+AP-CHECK { "id": 544, "name": "E1M4 - Flame Orbs [NE]", "pos": ["E1M4",7032,1760,-52], "keys": [] }
+AP-CHECK { "id": 556, "name": "E1M4 - Hellstaff [NE]", "pos": ["E1M4",6792,1736,-32], "keys": [] }
+AP-CHECK { "id": 473, "name": "E1M4 - Blue Key", "pos": ["E1M4",6744,1640,16], "keys": [] }
+AP-CHECK { "id": 587, "name": "E1M4 - Time Bomb of the Ancients [5928,1600]", "pos": ["E1M4",5928,1600,-48], "keys": [] }
+AP-CHECK { "id": 586, "name": "E1M4 - Time Bomb of the Ancients [5840,1640]", "pos": ["E1M4",5840,1640,-48], "keys": [] }
+AP-CHECK { "id": 585, "name": "E1M4 - Time Bomb of the Ancients [5832,1536]", "pos": ["E1M4",5832,1536,-48], "keys": [] }
+AP-CHECK { "id": 521, "name": "E1M4 - Energy Orb [5608,888]", "pos": ["E1M4",5608,888,-48], "keys": [] }
+AP-CHECK { "id": 567, "name": "E1M4 - Quartz Flask [SE]", "pos": ["E1M4",6040,120,-32], "keys": [] }
+AP-CHECK { "id": 510, "name": "E1M4 - Crystal Vial [5592,-568]", "pos": ["E1M4",5592,-568,96], "keys": [] }
+AP-CHECK { "id": 511, "name": "E1M4 - Crystal Vial [5752,-408]", "pos": ["E1M4",5752,-408,96], "keys": [] }
+AP-CHECK { "id": 560, "name": "E1M4 - Mace Spheres [4864,-896]", "pos": ["E1M4",4864,-896,48], "keys": [] }
+AP-CHECK { "id": 561, "name": "E1M4 - Mace Spheres [5056,-1088]", "pos": ["E1M4",5056,-1088,48], "keys": [] }
+AP-CHECK { "id": 541, "name": "E1M4 - Firemace", "pos": ["E1M4",5216,-1248,105], "keys": [] }
+AP-CHECK { "id": 509, "name": "E1M4 - Crystal Vial [5396,-1008]", "pos": ["E1M4",5396,-1008,104], "keys": [] }
+AP-CHECK { "id": 504, "name": "E1M4 - Crystal Vial [4972,-1428]", "pos": ["E1M4",4972,-1428,104], "keys": [] }
+AP-CHECK { "id": 563, "name": "E1M4 - Mace Spheres [SE]", "pos": ["E1M4",6032,-1256,192], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 534, "name": "E1M4 - Ethereal Arrows [6080,-960]", "pos": ["E1M4",6080,-960,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 512, "name": "E1M4 - Crystal Vial [6152,-968]", "pos": ["E1M4",6152,-968,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 535, "name": "E1M4 - Ethereal Arrows [6144,-896]", "pos": ["E1M4",6144,-896,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 573, "name": "E1M4 - Secret 1069", "pos": ["E1M4","secret","sector",1069], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 542, "name": "E1M4 - Flame Orbs [5696,-1336]", "pos": ["E1M4",5696,-1336,176], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 572, "name": "E1M4 - Ring of Invincibility", "pos": ["E1M4",5632,-1144,192], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 543, "name": "E1M4 - Flame Orbs [5824,-1216]", "pos": ["E1M4",5824,-1216,176], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 540, "name": "E1M4 - Exit", "pos": ["E1M4","exit"], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 677, "name": "E1M5 - Ethereal Crossbow", "pos": ["E1M5",2128,-1152,76], "keys": [] }
+AP-CHECK { "id": 666, "name": "E1M5 - Ethereal Arrows [2024,-1040]", "pos": ["E1M5",2024,-1040,76], "keys": [] }
+AP-CHECK { "id": 664, "name": "E1M5 - Ethereal Arrows [1912,-1000]", "pos": ["E1M5",1912,-1000,76], "keys": [] }
+AP-CHECK { "id": 663, "name": "E1M5 - Ethereal Arrows [1872,-904]", "pos": ["E1M5",1872,-904,76], "keys": [] }
+AP-CHECK { "id": 660, "name": "E1M5 - Ethereal Arrows [1736,-856]", "pos": ["E1M5",1736,-856,76], "keys": [] }
+AP-CHECK { "id": 752, "name": "E1M5 - Wand Crystals [352,-312]", "pos": ["E1M5",352,-312,0], "keys": [] }
+AP-CHECK { "id": 751, "name": "E1M5 - Wand Crystals [304,-336]", "pos": ["E1M5",304,-336,0], "keys": [] }
+AP-CHECK { "id": 676, "name": "E1M5 - Ethereal Arrows [SW]", "pos": ["E1M5",-1168,-456,-6], "keys": [] }
+AP-CHECK { "id": 727, "name": "E1M5 - Quiver of Ethereal Arrows [Center]", "pos": ["E1M5",-1944,544,0], "keys": [] }
+AP-CHECK { "id": 655, "name": "E1M5 - Ethereal Arrows [-1944,544]", "pos": ["E1M5",-1944,544,0], "keys": [] }
+AP-CHECK { "id": 652, "name": "E1M5 - Ethereal Arrows [-1864,1104]", "pos": ["E1M5",-1864,1104,0], "keys": [] }
+AP-CHECK { "id": 654, "name": "E1M5 - Ethereal Arrows [-1912,1136]", "pos": ["E1M5",-1912,1136,0], "keys": [] }
+AP-CHECK { "id": 694, "name": "E1M5 - Flame Orbs [-2464,1184]", "pos": ["E1M5",-2464,1184,8], "keys": [] }
+AP-CHECK { "id": 693, "name": "E1M5 - Flame Orbs [-2464,1056]", "pos": ["E1M5",-2464,1056,8], "keys": [] }
+AP-CHECK { "id": 695, "name": "E1M5 - Flame Orbs [-2464,928]", "pos": ["E1M5",-2464,928,8], "keys": [] }
+AP-CHECK { "id": 622, "name": "E1M5 - Crystal Geode", "pos": ["E1M5",-2656,848,0], "keys": [] }
+AP-CHECK { "id": 632, "name": "E1M5 - Crystal Vial [-3104,1056]", "pos": ["E1M5",-3104,1056,0], "keys": [] }
+AP-CHECK { "id": 633, "name": "E1M5 - Crystal Vial [-3104,1248]", "pos": ["E1M5",-3104,1248,0], "keys": [] }
+AP-CHECK { "id": 602, "name": "E1M5 - Claw Orbs [-3216,592]", "pos": ["E1M5",-3216,592,64], "keys": [] }
+AP-CHECK { "id": 604, "name": "E1M5 - Claw Orbs [-3256,648]", "pos": ["E1M5",-3256,648,64], "keys": [] }
+AP-CHECK { "id": 644, "name": "E1M5 - Dragon Claw", "pos": ["E1M5",-3328,680,64], "keys": [] }
+AP-CHECK { "id": 607, "name": "E1M5 - Claw Orbs [-3400,648]", "pos": ["E1M5",-3400,648,64], "keys": [] }
+AP-CHECK { "id": 608, "name": "E1M5 - Claw Orbs [-3440,584]", "pos": ["E1M5",-3440,584,64], "keys": [] }
+AP-CHECK { "id": 606, "name": "E1M5 - Claw Orbs [-3400,512]", "pos": ["E1M5",-3400,512,64], "keys": [] }
+AP-CHECK { "id": 605, "name": "E1M5 - Claw Orbs [-3328,472]", "pos": ["E1M5",-3328,472,64], "keys": [] }
+AP-CHECK { "id": 603, "name": "E1M5 - Claw Orbs [-3248,512]", "pos": ["E1M5",-3248,512,64], "keys": [] }
+AP-CHECK { "id": 721, "name": "E1M5 - Quartz Flask [-3632,576]", "pos": ["E1M5",-3632,576,64], "keys": [] }
+AP-CHECK { "id": 657, "name": "E1M5 - Ethereal Arrows [-3640,840]", "pos": ["E1M5",-3640,840,64], "keys": [] }
+AP-CHECK { "id": 729, "name": "E1M5 - Quiver of Ethereal Arrows [W]", "pos": ["E1M5",-3616,864,64], "keys": [] }
+AP-CHECK { "id": 656, "name": "E1M5 - Ethereal Arrows [-3592,888]", "pos": ["E1M5",-3592,888,64], "keys": [] }
+AP-CHECK { "id": 631, "name": "E1M5 - Crystal Vial [-3056,304]", "pos": ["E1M5",-3056,304,64], "keys": [] }
+AP-CHECK { "id": 737, "name": "E1M5 - Time Bomb of the Ancients [-2392,416]", "pos": ["E1M5",-2392,416,128], "keys": [] }
+AP-CHECK { "id": 629, "name": "E1M5 - Crystal Vial [-2528,256]", "pos": ["E1M5",-2528,256,128], "keys": [] }
+AP-CHECK { "id": 628, "name": "E1M5 - Crystal Vial [-2488,256]", "pos": ["E1M5",-2488,256,128], "keys": [] }
+AP-CHECK { "id": 601, "name": "E1M5 - Claw Orbs [-2368,1640]", "pos": ["E1M5",-2368,1640,144], "keys": [] }
+AP-CHECK { "id": 600, "name": "E1M5 - Claw Orbs [-2320,1664]", "pos": ["E1M5",-2320,1664,144], "keys": [] }
+AP-CHECK { "id": 736, "name": "E1M5 - Silver Shield", "pos": ["E1M5",-1888,1920,200], "keys": [] }
+AP-CHECK { "id": 718, "name": "E1M5 - Phoenix Rod", "pos": ["E1M5",-1880,2072,192], "keys": [] }
+AP-CHECK { "id": 686, "name": "E1M5 - Flame Orbs [-1808,2112]", "pos": ["E1M5",-1808,2112,192], "keys": [] }
+AP-CHECK { "id": 685, "name": "E1M5 - Flame Orbs [-1808,2096]", "pos": ["E1M5",-1808,2096,192], "keys": [] }
+AP-CHECK { "id": 716, "name": "E1M5 - Inferno Orb", "pos": ["E1M5",-1800,2104,192], "keys": [] }
+AP-CHECK { "id": 684, "name": "E1M5 - Flame Orbs [-1800,2104]", "pos": ["E1M5",-1800,2104,192], "keys": [] }
+AP-CHECK { "id": 682, "name": "E1M5 - Flame Orbs [-1792,2112]", "pos": ["E1M5",-1792,2112,192], "keys": [] }
+AP-CHECK { "id": 681, "name": "E1M5 - Flame Orbs [-1792,2096]", "pos": ["E1M5",-1792,2096,192], "keys": [] }
+AP-CHECK { "id": 725, "name": "E1M5 - Quartz Flask [NW]", "pos": ["E1M5",-1960,2096,192], "keys": [] }
+AP-CHECK { "id": 688, "name": "E1M5 - Flame Orbs [-1880,2216]", "pos": ["E1M5",-1880,2216,192], "keys": [] }
+AP-CHECK { "id": 689, "name": "E1M5 - Flame Orbs [-1896,2224]", "pos": ["E1M5",-1896,2224,192], "keys": [] }
+AP-CHECK { "id": 753, "name": "E1M5 - Yellow Key", "pos": ["E1M5",-1888,2336,192], "keys": [] }
+AP-CHECK { "id": 683, "name": "E1M5 - Flame Orbs [-1792,2408]", "pos": ["E1M5",-1792,2408,192], "keys": [] }
+AP-CHECK { "id": 599, "name": "E1M5 - Claw Orbs [-1688,2512]", "pos": ["E1M5",-1688,2512,96], "keys": [] }
+AP-CHECK { "id": 648, "name": "E1M5 - Energy Orb [NW]", "pos": ["E1M5",-1680,2520,96], "keys": [] }
+AP-CHECK { "id": 598, "name": "E1M5 - Claw Orbs [-1672,2528]", "pos": ["E1M5",-1672,2528,96], "keys": [] }
+AP-CHECK { "id": 687, "name": "E1M5 - Flame Orbs [-1872,2440]", "pos": ["E1M5",-1872,2440,192], "keys": [] }
+AP-CHECK { "id": 690, "name": "E1M5 - Flame Orbs [-1936,2424]", "pos": ["E1M5",-1936,2424,192], "keys": [] }
+AP-CHECK { "id": 627, "name": "E1M5 - Crystal Vial [-2120,2216]", "pos": ["E1M5",-2120,2216,96], "keys": [] }
+AP-CHECK { "id": 675, "name": "E1M5 - Ethereal Arrows [NW]", "pos": ["E1M5",-2096,2488,96], "keys": [] }
+AP-CHECK { "id": 692, "name": "E1M5 - Flame Orbs [-2000,2344]", "pos": ["E1M5",-2000,2344,192], "keys": [] }
+AP-CHECK { "id": 691, "name": "E1M5 - Flame Orbs [-2000,2320]", "pos": ["E1M5",-2000,2320,192], "keys": [] }
+AP-CHECK { "id": 680, "name": "E1M5 - Flame Orbs [-1776,2272]", "pos": ["E1M5",-1776,2272,192], "keys": [] }
+AP-CHECK { "id": 679, "name": "E1M5 - Flame Orbs [-1768,2304]", "pos": ["E1M5",-1768,2304,192], "keys": [] }
+AP-CHECK { "id": 625, "name": "E1M5 - Crystal Vial [-1600,2280]", "pos": ["E1M5",-1600,2280,96], "keys": [] }
+AP-CHECK { "id": 626, "name": "E1M5 - Crystal Vial [-1872,2616]", "pos": ["E1M5",-1872,2616,96], "keys": [] }
+AP-CHECK { "id": 624, "name": "E1M5 - Crystal Vial [-1240,1880]", "pos": ["E1M5",-1240,1880,104], "keys": [] }
+AP-CHECK { "id": 747, "name": "E1M5 - Wand Crystals [-1408,1728]", "pos": ["E1M5",-1408,1728,104], "keys": [] }
+AP-CHECK { "id": 748, "name": "E1M5 - Wand Crystals [-1448,1720]", "pos": ["E1M5",-1448,1720,104], "keys": [] }
+AP-CHECK { "id": 630, "name": "E1M5 - Crystal Vial [-3056,-144]", "pos": ["E1M5",-3056,-144,64], "keys": [] }
+AP-CHECK { "id": 739, "name": "E1M5 - Time Bomb of the Ancients [-2728,520]", "pos": ["E1M5",-2728,520,64], "keys": [] }
+AP-CHECK { "id": 738, "name": "E1M5 - Time Bomb of the Ancients [-2688,536]", "pos": ["E1M5",-2688,536,64], "keys": [] }
+AP-CHECK { "id": 746, "name": "E1M5 - Tome of Power", "pos": ["E1M5",-2696,736,133], "keys": [] }
+AP-CHECK { "id": 733, "name": "E1M5 - Secret 849", "pos": ["E1M5","secret","sector",849], "keys": [] }
+AP-CHECK { "id": 699, "name": "E1M5 - Flame Orbs [-2880,696]", "pos": ["E1M5",-2880,696,64], "keys": [] }
+AP-CHECK { "id": 696, "name": "E1M5 - Flame Orbs [-2840,704]", "pos": ["E1M5",-2840,704,64], "keys": [] }
+AP-CHECK { "id": 698, "name": "E1M5 - Flame Orbs [-2864,712]", "pos": ["E1M5",-2864,712,64], "keys": [] }
+AP-CHECK { "id": 700, "name": "E1M5 - Flame Orbs [-2888,728]", "pos": ["E1M5",-2888,728,64], "keys": [] }
+AP-CHECK { "id": 697, "name": "E1M5 - Flame Orbs [-2848,728]", "pos": ["E1M5",-2848,728,64], "keys": [] }
+AP-CHECK { "id": 734, "name": "E1M5 - Secret 871", "pos": ["E1M5","secret","sector",871], "keys": [] }
+AP-CHECK { "id": 719, "name": "E1M5 - Quartz Flask [-2028,540]", "pos": ["E1M5",-2028,540,136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 653, "name": "E1M5 - Ethereal Arrows [-1864,552]", "pos": ["E1M5",-1864,552,136], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 649, "name": "E1M5 - Energy Orb [SW]", "pos": ["E1M5",-1400,-24,128], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 661, "name": "E1M5 - Ethereal Arrows [1775,335]", "pos": ["E1M5",1775,335,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 662, "name": "E1M5 - Ethereal Arrows [1807,303]", "pos": ["E1M5",1807,303,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 743, "name": "E1M5 - Time Bomb of the Ancients [2648,808]", "pos": ["E1M5",2648,808,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 744, "name": "E1M5 - Time Bomb of the Ancients [2680,824]", "pos": ["E1M5",2680,824,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 722, "name": "E1M5 - Quartz Flask [2016,1248]", "pos": ["E1M5",2016,1248,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 730, "name": "E1M5 - Secret 1170", "pos": ["E1M5","secret","sector",1170], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 710, "name": "E1M5 - Hellstaff Runes [1888,1432]", "pos": ["E1M5",1888,1432,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 740, "name": "E1M5 - Time Bomb of the Ancients [1888,1456]", "pos": ["E1M5",1888,1456,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 741, "name": "E1M5 - Time Bomb of the Ancients [1920,1440]", "pos": ["E1M5",1920,1440,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 639, "name": "E1M5 - Crystal Vial [2264,1240]", "pos": ["E1M5",2264,1240,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 647, "name": "E1M5 - Energy Orb [E]", "pos": ["E1M5",2264,1480,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 742, "name": "E1M5 - Time Bomb of the Ancients [2264,1792]", "pos": ["E1M5",2264,1792,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 711, "name": "E1M5 - Hellstaff Runes [2456,1880]", "pos": ["E1M5",2456,1880,208], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 712, "name": "E1M5 - Hellstaff Runes [2632,1880]", "pos": ["E1M5",2632,1880,208], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 745, "name": "E1M5 - Time Bomb of the Ancients [2816,1792]", "pos": ["E1M5",2816,1792,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 669, "name": "E1M5 - Ethereal Arrows [2824,1480]", "pos": ["E1M5",2824,1480,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 641, "name": "E1M5 - Crystal Vial [2824,1240]", "pos": ["E1M5",2824,1240,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 713, "name": "E1M5 - Hellstaff Runes [E]", "pos": ["E1M5",2544,1360,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 709, "name": "E1M5 - Hellstaff", "pos": ["E1M5",2544,1600,192], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 640, "name": "E1M5 - Crystal Vial [2352,512]", "pos": ["E1M5",2352,512,184], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 668, "name": "E1M5 - Ethereal Arrows [2256,608]", "pos": ["E1M5",2256,608,200], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 637, "name": "E1M5 - Crystal Vial [2160,512]", "pos": ["E1M5",2160,512,208], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 667, "name": "E1M5 - Ethereal Arrows [2256,416]", "pos": ["E1M5",2256,416,200], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 703, "name": "E1M5 - Flame Orbs [1960,448]", "pos": ["E1M5",1960,448,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 616, "name": "E1M5 - Claw Orbs [1880,488]", "pos": ["E1M5",1880,488,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 646, "name": "E1M5 - Energy Orb [1880,512]", "pos": ["E1M5",1880,512,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 617, "name": "E1M5 - Claw Orbs [1880,536]", "pos": ["E1M5",1880,536,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 708, "name": "E1M5 - Green Key", "pos": ["E1M5",1696,512,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 726, "name": "E1M5 - Quartz Flask [SE]", "pos": ["E1M5",1240,512,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 635, "name": "E1M5 - Crystal Vial [1240,360]", "pos": ["E1M5",1240,360,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 645, "name": "E1M5 - Energy Orb [1312,448]", "pos": ["E1M5",1312,448,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 615, "name": "E1M5 - Claw Orbs [1312,448]", "pos": ["E1M5",1312,448,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 728, "name": "E1M5 - Quiver of Ethereal Arrows [E]", "pos": ["E1M5",1312,576,94], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 658, "name": "E1M5 - Ethereal Arrows [1312,576]", "pos": ["E1M5",1312,576,94], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 636, "name": "E1M5 - Crystal Vial [1240,664]", "pos": ["E1M5",1240,664,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 621, "name": "E1M5 - Claw Orbs [E]", "pos": ["E1M5",3264,928,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 706, "name": "E1M5 - Flame Orbs [3072,928]", "pos": ["E1M5",3072,928,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 670, "name": "E1M5 - Ethereal Arrows [3272,1272]", "pos": ["E1M5",3272,1272,88], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 717, "name": "E1M5 - Mystic Urn", "pos": ["E1M5",3272,1360,216], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 731, "name": "E1M5 - Secret 1718", "pos": ["E1M5","secret","sector",1718], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 671, "name": "E1M5 - Ethereal Arrows [3272,1448]", "pos": ["E1M5",3272,1448,88], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 707, "name": "E1M5 - Flame Orbs [3216,456]", "pos": ["E1M5",3216,456,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 724, "name": "E1M5 - Quartz Flask [3144,456]", "pos": ["E1M5",3144,456,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 705, "name": "E1M5 - Flame Orbs [3072,456]", "pos": ["E1M5",3072,456,96], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 704, "name": "E1M5 - Flame Orbs [1960,576]", "pos": ["E1M5",1960,576,224], "keys": ["KeyYellow"] }
+AP-CHECK { "id": 750, "name": "E1M5 - Wand Crystals [1736,1584]", "pos": ["E1M5",1736,1584,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 749, "name": "E1M5 - Wand Crystals [1696,1592]", "pos": ["E1M5",1696,1592,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 614, "name": "E1M5 - Claw Orbs [1128,1672]", "pos": ["E1M5",1128,1672,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 613, "name": "E1M5 - Claw Orbs [1096,1656]", "pos": ["E1M5",1096,1656,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 612, "name": "E1M5 - Claw Orbs [1072,1632]", "pos": ["E1M5",1072,1632,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 673, "name": "E1M5 - Ethereal Arrows [880,944]", "pos": ["E1M5",880,944,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 672, "name": "E1M5 - Ethereal Arrows [832,952]", "pos": ["E1M5",832,952,184], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 642, "name": "E1M5 - Crystal Vial [820,500]", "pos": ["E1M5",820,500,265], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 735, "name": "E1M5 - Shadowsphere", "pos": ["E1M5",1144,456,255], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 674, "name": "E1M5 - Ethereal Arrows [928,648]", "pos": ["E1M5",928,648,272], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 732, "name": "E1M5 - Secret 2262", "pos": ["E1M5","secret","sector",2262], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 715, "name": "E1M5 - Hellstaff Runes [S]", "pos": ["E1M5",1056,296,248], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 597, "name": "E1M5 - Bag of Holding", "pos": ["E1M5",1096,272,248], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 702, "name": "E1M5 - Flame Orbs [1112,232]", "pos": ["E1M5",1112,232,248], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 701, "name": "E1M5 - Flame Orbs [1080,224]", "pos": ["E1M5",1080,224,248], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 651, "name": "E1M5 - Ethereal Arrows [-1184,224]", "pos": ["E1M5",-1184,224,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 650, "name": "E1M5 - Ethereal Arrows [-1104,696]", "pos": ["E1M5",-1104,696,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 623, "name": "E1M5 - Crystal Vial [-1120,544]", "pos": ["E1M5",-1120,544,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 720, "name": "E1M5 - Quartz Flask [-352,160]", "pos": ["E1M5",-352,160,264], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 643, "name": "E1M5 - Crystal Vial [96,384]", "pos": ["E1M5",96,384,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 714, "name": "E1M5 - Hellstaff Runes [SW]", "pos": ["E1M5",-24,296,288], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 619, "name": "E1M5 - Claw Orbs [224,464]", "pos": ["E1M5",224,464,288], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 665, "name": "E1M5 - Ethereal Arrows [192,1632]", "pos": ["E1M5",192,1632,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 638, "name": "E1M5 - Crystal Vial [224,1248]", "pos": ["E1M5",224,1248,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 620, "name": "E1M5 - Claw Orbs [232,1832]", "pos": ["E1M5",232,1832,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 618, "name": "E1M5 - Claw Orbs [216,1808]", "pos": ["E1M5",216,1808,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 659, "name": "E1M5 - Ethereal Arrows [168,2008]", "pos": ["E1M5",168,2008,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 723, "name": "E1M5 - Quartz Flask [280,2008]", "pos": ["E1M5",280,2008,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 634, "name": "E1M5 - Crystal Vial [-608,160]", "pos": ["E1M5",-608,160,264], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 610, "name": "E1M5 - Claw Orbs [-864,320]", "pos": ["E1M5",-864,320,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 609, "name": "E1M5 - Claw Orbs [-832,320]", "pos": ["E1M5",-832,320,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 611, "name": "E1M5 - Claw Orbs [-896,320]", "pos": ["E1M5",-896,320,256], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 678, "name": "E1M5 - Exit", "pos": ["E1M5","exit"], "keys": ["KeyYellow", "KeyGreen"] }
+AP-CHECK { "id": 815, "name": "E1M6 - Ethereal Crossbow", "pos": ["E1M6",0,192,0], "keys": [] }
+AP-CHECK { "id": 797, "name": "E1M6 - Ethereal Arrows [-8,320]", "pos": ["E1M6",-8,320,0], "keys": [] }
+AP-CHECK { "id": 808, "name": "E1M6 - Ethereal Arrows [48,344]", "pos": ["E1M6",48,344,0], "keys": [] }
+AP-CHECK { "id": 754, "name": "E1M6 - Claw Orbs [-40,456]", "pos": ["E1M6",-40,456,0], "keys": [] }
+AP-CHECK { "id": 755, "name": "E1M6 - Claw Orbs [-96,432]", "pos": ["E1M6",-96,432,0], "keys": [] }
+AP-CHECK { "id": 781, "name": "E1M6 - Dragon Claw", "pos": ["E1M6",0,576,0], "keys": [] }
+AP-CHECK { "id": 846, "name": "E1M6 - Quartz Flask [W]", "pos": ["E1M6",0,-288,0], "keys": [] }
+AP-CHECK { "id": 769, "name": "E1M6 - Crystal Vial [2776,-768]", "pos": ["E1M6",2776,-768,-20], "keys": [] }
+AP-CHECK { "id": 768, "name": "E1M6 - Crystal Geode", "pos": ["E1M6",2952,-1168,-40], "keys": [] }
+AP-CHECK { "id": 785, "name": "E1M6 - Energy Orb [3000,-1416]", "pos": ["E1M6",3000,-1416,-40], "keys": [] }
+AP-CHECK { "id": 851, "name": "E1M6 - Quiver of Ethereal Arrows [SW]", "pos": ["E1M6",2624,-1376,-40], "keys": [] }
+AP-CHECK { "id": 843, "name": "E1M6 - Pile of Mace Spheres", "pos": ["E1M6",2688,-1152,-36], "keys": [] }
+AP-CHECK { "id": 841, "name": "E1M6 - Mystic Urn", "pos": ["E1M6",2528,-1376,24], "keys": [] }
+AP-CHECK { "id": 856, "name": "E1M6 - Secret 911", "pos": ["E1M6","secret","sector",911], "keys": [] }
+AP-CHECK { "id": 814, "name": "E1M6 - Ethereal Arrows [S]", "pos": ["E1M6",3160,-808,28], "keys": [] }
+AP-CHECK { "id": 866, "name": "E1M6 - Wand Crystals [SW]", "pos": ["E1M6",3272,-696,28], "keys": [] }
+AP-CHECK { "id": 867, "name": "E1M6 - Wand Crystals [W]", "pos": ["E1M6",3272,-200,124], "keys": [] }
+AP-CHECK { "id": 800, "name": "E1M6 - Ethereal Arrows [3160,-88]", "pos": ["E1M6",3160,-88,124], "keys": [] }
+AP-CHECK { "id": 780, "name": "E1M6 - Crystal Vial [W]", "pos": ["E1M6",2776,-128,172], "keys": [] }
+AP-CHECK { "id": 783, "name": "E1M6 - Energy Orb [2840,416]", "pos": ["E1M6",2840,416,172], "keys": [] }
+AP-CHECK { "id": 784, "name": "E1M6 - Energy Orb [2968,416]", "pos": ["E1M6",2968,416,172], "keys": [] }
+AP-CHECK { "id": 770, "name": "E1M6 - Crystal Vial [3776,-280]", "pos": ["E1M6",3776,-280,12], "keys": [] }
+AP-CHECK { "id": 788, "name": "E1M6 - Energy Orb [3840,-448]", "pos": ["E1M6",3840,-448,12], "keys": [] }
+AP-CHECK { "id": 762, "name": "E1M6 - Claw Orbs [3840,-448]", "pos": ["E1M6",3840,-448,12], "keys": [] }
+AP-CHECK { "id": 862, "name": "E1M6 - Time Bomb of the Ancients [4048,64]", "pos": ["E1M6",4048,64,-16], "keys": [] }
+AP-CHECK { "id": 861, "name": "E1M6 - Time Bomb of the Ancients [4048,128]", "pos": ["E1M6",4048,128,-16], "keys": [] }
+AP-CHECK { "id": 838, "name": "E1M6 - Mace Spheres [SW]", "pos": ["E1M6",3424,-312,12], "keys": [] }
+AP-CHECK { "id": 806, "name": "E1M6 - Ethereal Arrows [4360,120]", "pos": ["E1M6",4360,120,-20], "keys": [] }
+AP-CHECK { "id": 764, "name": "E1M6 - Claw Orbs [4616,368]", "pos": ["E1M6",4616,368,-20], "keys": [] }
+AP-CHECK { "id": 807, "name": "E1M6 - Ethereal Arrows [4664,688]", "pos": ["E1M6",4664,688,-20], "keys": [] }
+AP-CHECK { "id": 857, "name": "E1M6 - Silver Shield", "pos": ["E1M6",4704,816,-20], "keys": [] }
+AP-CHECK { "id": 771, "name": "E1M6 - Crystal Vial [4608,816]", "pos": ["E1M6",4608,816,-20], "keys": [] }
+AP-CHECK { "id": 772, "name": "E1M6 - Crystal Vial [4800,816]", "pos": ["E1M6",4800,816,-20], "keys": [] }
+AP-CHECK { "id": 821, "name": "E1M6 - Gauntlets of the Necromancer", "pos": ["E1M6",5064,536,52], "keys": [] }
+AP-CHECK { "id": 848, "name": "E1M6 - Quiver of Ethereal Arrows [3840,64]", "pos": ["E1M6",3840,64,148], "keys": [] }
+AP-CHECK { "id": 804, "name": "E1M6 - Ethereal Arrows [3840,64]", "pos": ["E1M6",3840,64,148], "keys": [] }
+AP-CHECK { "id": 794, "name": "E1M6 - Energy Orb [Center]", "pos": ["E1M6",4336,400,-108], "keys": [] }
+AP-CHECK { "id": 763, "name": "E1M6 - Claw Orbs [4336,400]", "pos": ["E1M6",4336,400,-108], "keys": [] }
+AP-CHECK { "id": 765, "name": "E1M6 - Claw Orbs [5656,168]", "pos": ["E1M6",5656,168,-232], "keys": [] }
+AP-CHECK { "id": 834, "name": "E1M6 - Hellstaff Runes [NE]", "pos": ["E1M6",6096,1504,-232], "keys": [] }
+AP-CHECK { "id": 812, "name": "E1M6 - Ethereal Arrows [6720,1512]", "pos": ["E1M6",6720,1512,-232], "keys": [] }
+AP-CHECK { "id": 793, "name": "E1M6 - Energy Orb [7056,1320]", "pos": ["E1M6",7056,1320,-232], "keys": [] }
+AP-CHECK { "id": 777, "name": "E1M6 - Crystal Vial [6968,984]", "pos": ["E1M6",6968,984,-232], "keys": [] }
+AP-CHECK { "id": 813, "name": "E1M6 - Ethereal Arrows [7128,384]", "pos": ["E1M6",7128,384,-232], "keys": [] }
+AP-CHECK { "id": 766, "name": "E1M6 - Claw Orbs [7064,536]", "pos": ["E1M6",7064,536,-232], "keys": [] }
+AP-CHECK { "id": 836, "name": "E1M6 - Mace Spheres [E]", "pos": ["E1M6",6984,408,-232], "keys": [] }
+AP-CHECK { "id": 795, "name": "E1M6 - Energy Orb [E]", "pos": ["E1M6",6928,256,-232], "keys": [] }
+AP-CHECK { "id": 864, "name": "E1M6 - Wand Crystals [E]", "pos": ["E1M6",6616,320,-232], "keys": [] }
+AP-CHECK { "id": 833, "name": "E1M6 - Hellstaff Runes [E]", "pos": ["E1M6",6384,344,-232], "keys": [] }
+AP-CHECK { "id": 778, "name": "E1M6 - Crystal Vial [7120,240]", "pos": ["E1M6",7120,240,-232], "keys": [] }
+AP-CHECK { "id": 774, "name": "E1M6 - Crystal Vial [5688,688]", "pos": ["E1M6",5688,688,-232], "keys": [] }
+AP-CHECK { "id": 865, "name": "E1M6 - Wand Crystals [NE]", "pos": ["E1M6",5760,864,-232], "keys": [] }
+AP-CHECK { "id": 849, "name": "E1M6 - Quiver of Ethereal Arrows [NE]", "pos": ["E1M6",5648,928,-232], "keys": [] }
+AP-CHECK { "id": 809, "name": "E1M6 - Ethereal Arrows [5648,928]", "pos": ["E1M6",5648,928,-232], "keys": [] }
+AP-CHECK { "id": 773, "name": "E1M6 - Crystal Vial [5688,1096]", "pos": ["E1M6",5688,1096,-232], "keys": [] }
+AP-CHECK { "id": 767, "name": "E1M6 - Claw Orbs [NE]", "pos": ["E1M6",5568,1368,-232], "keys": [] }
+AP-CHECK { "id": 837, "name": "E1M6 - Mace Spheres [NE]", "pos": ["E1M6",5616,1472,-232], "keys": [] }
+AP-CHECK { "id": 810, "name": "E1M6 - Ethereal Arrows [5752,1432]", "pos": ["E1M6",5752,1432,-232], "keys": [] }
+AP-CHECK { "id": 756, "name": "E1M6 - Claw Orbs [3040,1272]", "pos": ["E1M6",3040,1272,204], "keys": [] }
+AP-CHECK { "id": 757, "name": "E1M6 - Claw Orbs [3048,1368]", "pos": ["E1M6",3048,1368,204], "keys": [] }
+AP-CHECK { "id": 779, "name": "E1M6 - Crystal Vial [NW]", "pos": ["E1M6",3400,1552,52], "keys": [] }
+AP-CHECK { "id": 798, "name": "E1M6 - Ethereal Arrows [3056,2552]", "pos": ["E1M6",3056,2552,84], "keys": [] }
+AP-CHECK { "id": 799, "name": "E1M6 - Ethereal Arrows [3064,2648]", "pos": ["E1M6",3064,2648,84], "keys": [] }
+AP-CHECK { "id": 802, "name": "E1M6 - Ethereal Arrows [3344,2648]", "pos": ["E1M6",3344,2648,84], "keys": [] }
+AP-CHECK { "id": 803, "name": "E1M6 - Ethereal Arrows [3384,2568]", "pos": ["E1M6",3384,2568,84], "keys": [] }
+AP-CHECK { "id": 844, "name": "E1M6 - Quartz Flask [3400,1008]", "pos": ["E1M6",3400,1008,76], "keys": [] }
+AP-CHECK { "id": 850, "name": "E1M6 - Quiver of Ethereal Arrows [NW]", "pos": ["E1M6",3312,1008,76], "keys": [] }
+AP-CHECK { "id": 801, "name": "E1M6 - Ethereal Arrows [3312,1008]", "pos": ["E1M6",3312,1008,76], "keys": [] }
+AP-CHECK { "id": 787, "name": "E1M6 - Energy Orb [3216,968]", "pos": ["E1M6",3216,968,76], "keys": [] }
+AP-CHECK { "id": 761, "name": "E1M6 - Claw Orbs [3216,968]", "pos": ["E1M6",3216,968,76], "keys": [] }
+AP-CHECK { "id": 786, "name": "E1M6 - Energy Orb [3144,1040]", "pos": ["E1M6",3144,1040,76], "keys": [] }
+AP-CHECK { "id": 758, "name": "E1M6 - Claw Orbs [3144,1040]", "pos": ["E1M6",3144,1040,76], "keys": [] }
+AP-CHECK { "id": 805, "name": "E1M6 - Ethereal Arrows [3944,1392]", "pos": ["E1M6",3944,1392,36], "keys": [] }
+AP-CHECK { "id": 789, "name": "E1M6 - Energy Orb [4128,800]", "pos": ["E1M6",4128,800,36], "keys": [] }
+AP-CHECK { "id": 760, "name": "E1M6 - Claw Orbs [3200,576]", "pos": ["E1M6",3200,576,36], "keys": [] }
+AP-CHECK { "id": 820, "name": "E1M6 - Flame Orbs [SW]", "pos": ["E1M6",3200,416,36], "keys": [] }
+AP-CHECK { "id": 759, "name": "E1M6 - Claw Orbs [3200,256]", "pos": ["E1M6",3200,256,36], "keys": [] }
+AP-CHECK { "id": 826, "name": "E1M6 - Hellstaff Runes [3616,96]", "pos": ["E1M6",3616,96,40], "keys": [] }
+AP-CHECK { "id": 847, "name": "E1M6 - Quiver of Ethereal Arrows [3744,160]", "pos": ["E1M6",3744,160,40], "keys": [] }
+AP-CHECK { "id": 827, "name": "E1M6 - Hellstaff Runes [3800,296]", "pos": ["E1M6",3800,296,40], "keys": [] }
+AP-CHECK { "id": 845, "name": "E1M6 - Quartz Flask [3544,352]", "pos": ["E1M6",3544,352,40], "keys": [] }
+AP-CHECK { "id": 819, "name": "E1M6 - Flame Orbs [NW]", "pos": ["E1M6",3864,2024,40], "keys": [] }
+AP-CHECK { "id": 858, "name": "E1M6 - Time Bomb of the Ancients [3792,2024]", "pos": ["E1M6",3792,2024,40], "keys": [] }
+AP-CHECK { "id": 860, "name": "E1M6 - Time Bomb of the Ancients [3824,2104]", "pos": ["E1M6",3824,2104,40], "keys": [] }
+AP-CHECK { "id": 859, "name": "E1M6 - Time Bomb of the Ancients [3824,1944]", "pos": ["E1M6",3824,1944,40], "keys": [] }
+AP-CHECK { "id": 854, "name": "E1M6 - Secret 1727", "pos": ["E1M6","secret","sector",1727], "keys": [] }
+AP-CHECK { "id": 839, "name": "E1M6 - Map Scroll", "pos": ["E1M6",4480,2208,52], "keys": [] }
+AP-CHECK { "id": 796, "name": "E1M6 - Energy Orb [N]", "pos": ["E1M6",4704,1632,36], "keys": [] }
+AP-CHECK { "id": 831, "name": "E1M6 - Hellstaff Runes [4904,1232]", "pos": ["E1M6",4904,1232,40], "keys": [] }
+AP-CHECK { "id": 825, "name": "E1M6 - Hellstaff", "pos": ["E1M6",4968,1216,40], "keys": [] }
+AP-CHECK { "id": 832, "name": "E1M6 - Hellstaff Runes [5008,1160]", "pos": ["E1M6",5008,1160,40], "keys": [] }
+AP-CHECK { "id": 790, "name": "E1M6 - Energy Orb [6432,1888]", "pos": ["E1M6",6432,1888,-124], "keys": [] }
+AP-CHECK { "id": 842, "name": "E1M6 - Phoenix Rod", "pos": ["E1M6",6560,1888,-124], "keys": [] }
+AP-CHECK { "id": 792, "name": "E1M6 - Energy Orb [6688,1888]", "pos": ["E1M6",6688,1888,-124], "keys": [] }
+AP-CHECK { "id": 776, "name": "E1M6 - Crystal Vial [6688,2024]", "pos": ["E1M6",6688,2024,-124], "keys": [] }
+AP-CHECK { "id": 775, "name": "E1M6 - Crystal Vial [6432,2024]", "pos": ["E1M6",6432,2024,-124], "keys": [] }
+AP-CHECK { "id": 782, "name": "E1M6 - Enchanted Shield", "pos": ["E1M6",6560,2160,-124], "keys": [] }
+AP-CHECK { "id": 829, "name": "E1M6 - Hellstaff Runes [4512,1608]", "pos": ["E1M6",4512,1608,52], "keys": [] }
+AP-CHECK { "id": 822, "name": "E1M6 - Greater Runes [N]", "pos": ["E1M6",4512,1632,52], "keys": [] }
+AP-CHECK { "id": 830, "name": "E1M6 - Hellstaff Runes [4512,1656]", "pos": ["E1M6",4512,1656,52], "keys": [] }
+AP-CHECK { "id": 868, "name": "E1M6 - Yellow Key", "pos": ["E1M6",6400,960,-140], "keys": [] }
+AP-CHECK { "id": 817, "name": "E1M6 - Flame Orbs [6304,1056]", "pos": ["E1M6",6304,1056,-220], "keys": [] }
+AP-CHECK { "id": 791, "name": "E1M6 - Energy Orb [6496,1056]", "pos": ["E1M6",6496,1056,-220], "keys": [] }
+AP-CHECK { "id": 818, "name": "E1M6 - Flame Orbs [6496,864]", "pos": ["E1M6",6496,864,-220], "keys": [] }
+AP-CHECK { "id": 811, "name": "E1M6 - Ethereal Arrows [6304,864]", "pos": ["E1M6",6304,864,-220], "keys": [] }
+AP-CHECK { "id": 855, "name": "E1M6 - Secret 1740", "pos": ["E1M6","secret","sector",1740], "keys": [] }
+AP-CHECK { "id": 863, "name": "E1M6 - Time Bomb of the Ancients [E]", "pos": ["E1M6",7408,736,-172], "keys": [] }
+AP-CHECK { "id": 840, "name": "E1M6 - Morph Ovum", "pos": ["E1M6",7408,992,-172], "keys": [] }
+AP-CHECK { "id": 823, "name": "E1M6 - Greater Runes [S]", "pos": ["E1M6",4192,544,-108], "keys": [] }
+AP-CHECK { "id": 835, "name": "E1M6 - Hellstaff Runes [W]", "pos": ["E1M6",4224,576,-108], "keys": [] }
+AP-CHECK { "id": 828, "name": "E1M6 - Hellstaff Runes [4160,512]", "pos": ["E1M6",4160,512,-108], "keys": [] }
+AP-CHECK { "id": 853, "name": "E1M6 - Secret 1297", "pos": ["E1M6","secret","sector",1297], "keys": [] }
+AP-CHECK { "id": 824, "name": "E1M6 - Green Key", "pos": ["E1M6",2576,744,176], "keys": [] }
+AP-CHECK { "id": 852, "name": "E1M6 - Secret 1269", "pos": ["E1M6","secret","sector",1269], "keys": [] }
+AP-CHECK { "id": 816, "name": "E1M6 - Exit", "pos": ["E1M6","exit"], "keys": ["KeyGreen"] }
+AP-CHECK { "id": 923, "name": "E1M7 - Crystal Vial [SE]", "pos": ["E1M7",896,-192,-32], "keys": [] }
+AP-CHECK { "id": 925, "name": "E1M7 - Dragon Claw", "pos": ["E1M7",960,-64,-32], "keys": [] }
+AP-CHECK { "id": 899, "name": "E1M7 - Claw Orbs [960,352]", "pos": ["E1M7",960,352,-48], "keys": [] }
+AP-CHECK { "id": 898, "name": "E1M7 - Claw Orbs [944,160]", "pos": ["E1M7",944,160,-48], "keys": [] }
+AP-CHECK { "id": 1030, "name": "E1M7 - Wand Crystals [736,56]", "pos": ["E1M7",736,56,-48], "keys": [] }
+AP-CHECK { "id": 897, "name": "E1M7 - Claw Orbs [496,176]", "pos": ["E1M7",496,176,-48], "keys": [] }
+AP-CHECK { "id": 896, "name": "E1M7 - Claw Orbs [472,400]", "pos": ["E1M7",472,400,-48], "keys": [] }
+AP-CHECK { "id": 1029, "name": "E1M7 - Wand Crystals [704,544]", "pos": ["E1M7",704,544,-48], "keys": [] }
+AP-CHECK { "id": 940, "name": "E1M7 - Energy Orb [0,128]", "pos": ["E1M7",0,128,96], "keys": [] }
+AP-CHECK { "id": 891, "name": "E1M7 - Claw Orbs [0,128]", "pos": ["E1M7",0,128,96], "keys": [] }
+AP-CHECK { "id": 941, "name": "E1M7 - Energy Orb [0,448]", "pos": ["E1M7",0,448,96], "keys": [] }
+AP-CHECK { "id": 892, "name": "E1M7 - Claw Orbs [0,448]", "pos": ["E1M7",0,448,96], "keys": [] }
+AP-CHECK { "id": 949, "name": "E1M7 - Ethereal Arrows [-272,760]", "pos": ["E1M7",-272,760,96], "keys": [] }
+AP-CHECK { "id": 957, "name": "E1M7 - Ethereal Arrows [272,760]", "pos": ["E1M7",272,760,96], "keys": [] }
+AP-CHECK { "id": 875, "name": "E1M7 - Claw Orbs [-160,1152]", "pos": ["E1M7",-160,1152,96], "keys": [] }
+AP-CHECK { "id": 876, "name": "E1M7 - Claw Orbs [-160,1280]", "pos": ["E1M7",-160,1280,96], "keys": [] }
+AP-CHECK { "id": 894, "name": "E1M7 - Claw Orbs [160,1280]", "pos": ["E1M7",160,1280,96], "keys": [] }
+AP-CHECK { "id": 893, "name": "E1M7 - Claw Orbs [160,1152]", "pos": ["E1M7",160,1152,96], "keys": [] }
+AP-CHECK { "id": 902, "name": "E1M7 - Crystal Vial [-1632,2016]", "pos": ["E1M7",-1632,2016,-136], "keys": [] }
+AP-CHECK { "id": 1013, "name": "E1M7 - Silver Shield [E]", "pos": ["E1M7",-1576,2240,-144], "keys": [] }
+AP-CHECK { "id": 903, "name": "E1M7 - Crystal Vial [-1632,2464]", "pos": ["E1M7",-1632,2464,-144], "keys": [] }
+AP-CHECK { "id": 997, "name": "E1M7 - Quiver of Ethereal Arrows [-1440,2240]", "pos": ["E1M7",-1440,2240,-148], "keys": [] }
+AP-CHECK { "id": 961, "name": "E1M7 - Ethereal Crossbow", "pos": ["E1M7",-1088,2240,-148], "keys": [] }
+AP-CHECK { "id": 1001, "name": "E1M7 - Quiver of Ethereal Arrows [-736,2240]", "pos": ["E1M7",-736,2240,-148], "keys": [] }
+AP-CHECK { "id": 889, "name": "E1M7 - Claw Orbs [-704,1632]", "pos": ["E1M7",-704,1632,-64], "keys": [] }
+AP-CHECK { "id": 871, "name": "E1M7 - Claw Orbs [-1024,1632]", "pos": ["E1M7",-1024,1632,-64], "keys": [] }
+AP-CHECK { "id": 901, "name": "E1M7 - Claw Orbs [S]", "pos": ["E1M7",-1344,1632,-64], "keys": [] }
+AP-CHECK { "id": 943, "name": "E1M7 - Ethereal Arrows [-1664,1632]", "pos": ["E1M7",-1664,1632,-64], "keys": [] }
+AP-CHECK { "id": 1005, "name": "E1M7 - Quiver of Ethereal Arrows [S]", "pos": ["E1M7",-2208,1632,-64], "keys": [] }
+AP-CHECK { "id": 946, "name": "E1M7 - Ethereal Arrows [-2208,1632]", "pos": ["E1M7",-2208,1632,-64], "keys": [] }
+AP-CHECK { "id": 1025, "name": "E1M7 - Wand Crystals [-2400,1632]", "pos": ["E1M7",-2400,1632,64], "keys": [] }
+AP-CHECK { "id": 904, "name": "E1M7 - Crystal Vial [-2464,1632]", "pos": ["E1M7",-2464,1632,64], "keys": [] }
+AP-CHECK { "id": 1026, "name": "E1M7 - Wand Crystals [-2528,1632]", "pos": ["E1M7",-2528,1632,64], "keys": [] }
+AP-CHECK { "id": 951, "name": "E1M7 - Ethereal Arrows [-2912,1760]", "pos": ["E1M7",-2912,1760,64], "keys": [] }
+AP-CHECK { "id": 959, "name": "E1M7 - Ethereal Arrows [SW]", "pos": ["E1M7",-3488,1760,64], "keys": [] }
+AP-CHECK { "id": 931, "name": "E1M7 - Energy Orb [-3352,1264]", "pos": ["E1M7",-3352,1264,0], "keys": [] }
+AP-CHECK { "id": 882, "name": "E1M7 - Claw Orbs [-3352,1264]", "pos": ["E1M7",-3352,1264,0], "keys": [] }
+AP-CHECK { "id": 993, "name": "E1M7 - Quartz Flask [-3296,1376]", "pos": ["E1M7",-3296,1376,0], "keys": [] }
+AP-CHECK { "id": 930, "name": "E1M7 - Energy Orb [-3120,1440]", "pos": ["E1M7",-3120,1440,0], "keys": [] }
+AP-CHECK { "id": 881, "name": "E1M7 - Claw Orbs [-3120,1440]", "pos": ["E1M7",-3120,1440,0], "keys": [] }
+AP-CHECK { "id": 924, "name": "E1M7 - Crystal Vial [S]", "pos": ["E1M7",-3104,1328,0], "keys": [] }
+AP-CHECK { "id": 879, "name": "E1M7 - Claw Orbs [-2992,1272]", "pos": ["E1M7",-2992,1272,0], "keys": [] }
+AP-CHECK { "id": 883, "name": "E1M7 - Claw Orbs [-3384,1408]", "pos": ["E1M7",-3384,1408,0], "keys": [] }
+AP-CHECK { "id": 972, "name": "E1M7 - Gauntlets of the Necromancer", "pos": ["E1M7",-3200,1504,0], "keys": [] }
+AP-CHECK { "id": 932, "name": "E1M7 - Energy Orb [-3904,1344]", "pos": ["E1M7",-3904,1344,64], "keys": [] }
+AP-CHECK { "id": 908, "name": "E1M7 - Crystal Vial [-4128,1384]", "pos": ["E1M7",-4128,1384,89], "keys": [] }
+AP-CHECK { "id": 910, "name": "E1M7 - Crystal Vial [-4344,1360]", "pos": ["E1M7",-4344,1360,89], "keys": [] }
+AP-CHECK { "id": 994, "name": "E1M7 - Quartz Flask [-4480,1344]", "pos": ["E1M7",-4480,1344,89], "keys": [] }
+AP-CHECK { "id": 912, "name": "E1M7 - Crystal Vial [-4672,1384]", "pos": ["E1M7",-4672,1384,89], "keys": [] }
+AP-CHECK { "id": 915, "name": "E1M7 - Crystal Vial [-4864,1344]", "pos": ["E1M7",-4864,1344,89], "keys": [] }
+AP-CHECK { "id": 911, "name": "E1M7 - Crystal Vial [-4584,1312]", "pos": ["E1M7",-4584,1312,89], "keys": [] }
+AP-CHECK { "id": 909, "name": "E1M7 - Crystal Vial [-4168,1312]", "pos": ["E1M7",-4168,1312,89], "keys": [] }
+AP-CHECK { "id": 999, "name": "E1M7 - Quiver of Ethereal Arrows [-4480,1184]", "pos": ["E1M7",-4480,1184,64], "keys": [] }
+AP-CHECK { "id": 937, "name": "E1M7 - Energy Orb [-5056,1344]", "pos": ["E1M7",-5056,1344,64], "keys": [] }
+AP-CHECK { "id": 938, "name": "E1M7 - Energy Orb [-5536,1760]", "pos": ["E1M7",-5536,1760,64], "keys": [] }
+AP-CHECK { "id": 1028, "name": "E1M7 - Wand Crystals [-5760,1664]", "pos": ["E1M7",-5760,1664,89], "keys": [] }
+AP-CHECK { "id": 1000, "name": "E1M7 - Quiver of Ethereal Arrows [-5712,1584]", "pos": ["E1M7",-5712,1584,89], "keys": [] }
+AP-CHECK { "id": 1027, "name": "E1M7 - Wand Crystals [-5632,1536]", "pos": ["E1M7",-5632,1536,89], "keys": [] }
+AP-CHECK { "id": 934, "name": "E1M7 - Energy Orb [-4544,2112]", "pos": ["E1M7",-4544,2112,64], "keys": [] }
+AP-CHECK { "id": 936, "name": "E1M7 - Energy Orb [-4928,2112]", "pos": ["E1M7",-4928,2112,64], "keys": [] }
+AP-CHECK { "id": 884, "name": "E1M7 - Claw Orbs [-3392,2464]", "pos": ["E1M7",-3392,2464,64], "keys": [] }
+AP-CHECK { "id": 880, "name": "E1M7 - Claw Orbs [-3008,2464]", "pos": ["E1M7",-3008,2464,64], "keys": [] }
+AP-CHECK { "id": 942, "name": "E1M7 - Energy Orb [Center]", "pos": ["E1M7",-3200,3264,146], "keys": [] }
+AP-CHECK { "id": 907, "name": "E1M7 - Crystal Vial [-3488,2976]", "pos": ["E1M7",-3488,2976,128], "keys": [] }
+AP-CHECK { "id": 906, "name": "E1M7 - Crystal Vial [-2912,2976]", "pos": ["E1M7",-2912,2976,128], "keys": [] }
+AP-CHECK { "id": 952, "name": "E1M7 - Ethereal Arrows [-2912,2912]", "pos": ["E1M7",-2912,2912,64], "keys": [] }
+AP-CHECK { "id": 960, "name": "E1M7 - Ethereal Arrows [W]", "pos": ["E1M7",-3488,2912,64], "keys": [] }
+AP-CHECK { "id": 992, "name": "E1M7 - Pile of Mace Spheres", "pos": ["E1M7",-3200,3360,128], "keys": [] }
+AP-CHECK { "id": 888, "name": "E1M7 - Claw Orbs [-3768,2560]", "pos": ["E1M7",-3768,2560,89], "keys": [] }
+AP-CHECK { "id": 887, "name": "E1M7 - Claw Orbs [-3768,2512]", "pos": ["E1M7",-3768,2512,89], "keys": [] }
+AP-CHECK { "id": 886, "name": "E1M7 - Claw Orbs [-3768,2400]", "pos": ["E1M7",-3768,2400,89], "keys": [] }
+AP-CHECK { "id": 885, "name": "E1M7 - Claw Orbs [-3768,2328]", "pos": ["E1M7",-3768,2328,89], "keys": [] }
+AP-CHECK { "id": 1015, "name": "E1M7 - Time Bomb of the Ancients [-2328,2768]", "pos": ["E1M7",-2328,2768,-64], "keys": [] }
+AP-CHECK { "id": 1016, "name": "E1M7 - Time Bomb of the Ancients [-2456,2792]", "pos": ["E1M7",-2456,2792,-64], "keys": [] }
+AP-CHECK { "id": 1017, "name": "E1M7 - Time Bomb of the Ancients [-2464,2888]", "pos": ["E1M7",-2464,2888,-64], "keys": [] }
+AP-CHECK { "id": 1018, "name": "E1M7 - Time Bomb of the Ancients [-2552,2840]", "pos": ["E1M7",-2552,2840,-64], "keys": [] }
+AP-CHECK { "id": 944, "name": "E1M7 - Ethereal Arrows [-1664,2840]", "pos": ["E1M7",-1664,2840,-64], "keys": [] }
+AP-CHECK { "id": 874, "name": "E1M7 - Claw Orbs [-1344,2840]", "pos": ["E1M7",-1344,2840,-64], "keys": [] }
+AP-CHECK { "id": 963, "name": "E1M7 - Flame Orbs [-1024,2840]", "pos": ["E1M7",-1024,2840,-64], "keys": [] }
+AP-CHECK { "id": 890, "name": "E1M7 - Claw Orbs [-704,2840]", "pos": ["E1M7",-704,2840,-64], "keys": [] }
+AP-CHECK { "id": 989, "name": "E1M7 - Mace Spheres [SE]", "pos": ["E1M7",32,2216,-16], "keys": [] }
+AP-CHECK { "id": 996, "name": "E1M7 - Quartz Flask [SE]", "pos": ["E1M7",96,2032,-16], "keys": [] }
+AP-CHECK { "id": 1009, "name": "E1M7 - Secret 2400", "pos": ["E1M7","secret","sector",2400], "keys": [] }
+AP-CHECK { "id": 964, "name": "E1M7 - Flame Orbs [-32,1976]", "pos": ["E1M7",-32,1976,-16], "keys": [] }
+AP-CHECK { "id": 1007, "name": "E1M7 - Ring of Invincibility", "pos": ["E1M7",80,1832,-16], "keys": [] }
+AP-CHECK { "id": 927, "name": "E1M7 - Energy Orb [-232,2344]", "pos": ["E1M7",-232,2344,-16], "keys": [] }
+AP-CHECK { "id": 878, "name": "E1M7 - Claw Orbs [-232,2344]", "pos": ["E1M7",-232,2344,-16], "keys": [] }
+AP-CHECK { "id": 926, "name": "E1M7 - Energy Orb [-232,2136]", "pos": ["E1M7",-232,2136,-16], "keys": [] }
+AP-CHECK { "id": 877, "name": "E1M7 - Claw Orbs [-232,2136]", "pos": ["E1M7",-232,2136,-16], "keys": [] }
+AP-CHECK { "id": 928, "name": "E1M7 - Energy Orb [-236,1924]", "pos": ["E1M7",-236,1924,-16], "keys": [] }
+AP-CHECK { "id": 929, "name": "E1M7 - Energy Orb [-236,2556]", "pos": ["E1M7",-236,2556,-16], "keys": [] }
+AP-CHECK { "id": 1003, "name": "E1M7 - Quiver of Ethereal Arrows [E]", "pos": ["E1M7",248,1936,233], "keys": [] }
+AP-CHECK { "id": 955, "name": "E1M7 - Ethereal Arrows [248,1936]", "pos": ["E1M7",248,1936,233], "keys": [] }
+AP-CHECK { "id": 986, "name": "E1M7 - Hellstaff Runes [448,2472]", "pos": ["E1M7",448,2472,230], "keys": [] }
+AP-CHECK { "id": 973, "name": "E1M7 - Greater Runes [E]", "pos": ["E1M7",448,2472,230], "keys": [] }
+AP-CHECK { "id": 975, "name": "E1M7 - Hellstaff", "pos": ["E1M7",656,2304,208], "keys": [] }
+AP-CHECK { "id": 985, "name": "E1M7 - Hellstaff Runes [264,2272]", "pos": ["E1M7",264,2272,233], "keys": [] }
+AP-CHECK { "id": 984, "name": "E1M7 - Hellstaff Runes [256,2344]", "pos": ["E1M7",256,2344,233], "keys": [] }
+AP-CHECK { "id": 956, "name": "E1M7 - Ethereal Arrows [264,2880]", "pos": ["E1M7",264,2880,-16], "keys": [] }
+AP-CHECK { "id": 895, "name": "E1M7 - Claw Orbs [180,2896]", "pos": ["E1M7",180,2896,-16], "keys": [] }
+AP-CHECK { "id": 921, "name": "E1M7 - Crystal Vial [E]", "pos": ["E1M7",180,2964,-16], "keys": [] }
+AP-CHECK { "id": 958, "name": "E1M7 - Ethereal Arrows [96,2880]", "pos": ["E1M7",96,2880,-16], "keys": [] }
+AP-CHECK { "id": 947, "name": "E1M7 - Ethereal Arrows [-2624,2304]", "pos": ["E1M7",-2624,2304,64], "keys": [] }
+AP-CHECK { "id": 998, "name": "E1M7 - Quiver of Ethereal Arrows [-1912,2048]", "pos": ["E1M7",-1912,2048,64], "keys": [] }
+AP-CHECK { "id": 945, "name": "E1M7 - Ethereal Arrows [-1912,2048]", "pos": ["E1M7",-1912,2048,64], "keys": [] }
+AP-CHECK { "id": 870, "name": "E1M7 - Blue Key", "pos": ["E1M7",-1664,2240,104], "keys": [] }
+AP-CHECK { "id": 948, "name": "E1M7 - Ethereal Arrows [-2688,2632]", "pos": ["E1M7",-2688,2632,64], "keys": [] }
+AP-CHECK { "id": 950, "name": "E1M7 - Ethereal Arrows [-2752,2568]", "pos": ["E1M7",-2752,2568,64], "keys": [] }
+AP-CHECK { "id": 905, "name": "E1M7 - Crystal Vial [-2720,2496]", "pos": ["E1M7",-2720,2496,64], "keys": [] }
+AP-CHECK { "id": 1002, "name": "E1M7 - Quiver of Ethereal Arrows [Center]", "pos": ["E1M7",-2720,2600,64], "keys": [] }
+AP-CHECK { "id": 983, "name": "E1M7 - Hellstaff Runes [-4816,2576]", "pos": ["E1M7",-4816,2576,89], "keys": [] }
+AP-CHECK { "id": 1021, "name": "E1M7 - Time Bomb of the Ancients [-5120,3008]", "pos": ["E1M7",-5120,3008,192], "keys": [] }
+AP-CHECK { "id": 982, "name": "E1M7 - Hellstaff Runes [-4728,2912]", "pos": ["E1M7",-4728,2912,217], "keys": [] }
+AP-CHECK { "id": 974, "name": "E1M7 - Greater Runes [W]", "pos": ["E1M7",-4728,2912,217], "keys": [] }
+AP-CHECK { "id": 913, "name": "E1M7 - Crystal Vial [-4672,2920]", "pos": ["E1M7",-4672,2920,217], "keys": [] }
+AP-CHECK { "id": 1020, "name": "E1M7 - Time Bomb of the Ancients [-4352,3008]", "pos": ["E1M7",-4352,3008,192], "keys": [] }
+AP-CHECK { "id": 1019, "name": "E1M7 - Time Bomb of the Ancients [-4288,2944]", "pos": ["E1M7",-4288,2944,192], "keys": [] }
+AP-CHECK { "id": 1024, "name": "E1M7 - Tome of Power", "pos": ["E1M7",-4344,2616,217], "keys": [] }
+AP-CHECK { "id": 980, "name": "E1M7 - Hellstaff Runes [-4376,2528]", "pos": ["E1M7",-4376,2528,217], "keys": [] }
+AP-CHECK { "id": 914, "name": "E1M7 - Crystal Vial [-4784,2920]", "pos": ["E1M7",-4784,2920,217], "keys": [] }
+AP-CHECK { "id": 1022, "name": "E1M7 - Time Bomb of the Ancients [-5184,2944]", "pos": ["E1M7",-5184,2944,192], "keys": [] }
+AP-CHECK { "id": 981, "name": "E1M7 - Hellstaff Runes [-4656,2512]", "pos": ["E1M7",-4656,2512,89], "keys": [] }
+AP-CHECK { "id": 1011, "name": "E1M7 - Secret 660", "pos": ["E1M7","secret","sector",660], "keys": [] }
+AP-CHECK { "id": 1012, "name": "E1M7 - Shadowsphere", "pos": ["E1M7",-5304,2592,192], "keys": [] }
+AP-CHECK { "id": 920, "name": "E1M7 - Crystal Vial [-6248,2848]", "pos": ["E1M7",-6248,2848,-128], "keys": [] }
+AP-CHECK { "id": 919, "name": "E1M7 - Crystal Vial [-6248,2600]", "pos": ["E1M7",-6248,2600,-128], "keys": [] }
+AP-CHECK { "id": 968, "name": "E1M7 - Flame Orbs [-5936,2624]", "pos": ["E1M7",-5936,2624,-103], "keys": [] }
+AP-CHECK { "id": 971, "name": "E1M7 - Flame Orbs [SW]", "pos": ["E1M7",-5936,2544,-103], "keys": [] }
+AP-CHECK { "id": 939, "name": "E1M7 - Energy Orb [-5768,2424]", "pos": ["E1M7",-5768,2424,-128], "keys": [] }
+AP-CHECK { "id": 1006, "name": "E1M7 - Quiver of Ethereal Arrows [W]", "pos": ["E1M7",-5768,2728,-128], "keys": [] }
+AP-CHECK { "id": 991, "name": "E1M7 - Phoenix Rod", "pos": ["E1M7",-6112,2112,-128], "keys": [] }
+AP-CHECK { "id": 1014, "name": "E1M7 - Silver Shield [W]", "pos": ["E1M7",-5952,2112,-105], "keys": [] }
+AP-CHECK { "id": 970, "name": "E1M7 - Flame Orbs [-6240,3176]", "pos": ["E1M7",-6240,3176,-128], "keys": [] }
+AP-CHECK { "id": 918, "name": "E1M7 - Crystal Vial [-6160,3240]", "pos": ["E1M7",-6160,3240,-128], "keys": [] }
+AP-CHECK { "id": 969, "name": "E1M7 - Flame Orbs [-6080,3176]", "pos": ["E1M7",-6080,3176,-128], "keys": [] }
+AP-CHECK { "id": 1008, "name": "E1M7 - Secret 2374", "pos": ["E1M7","secret","sector",2374], "keys": [] }
+AP-CHECK { "id": 869, "name": "E1M7 - Bag of Holding", "pos": ["E1M7",-6760,2032,-136], "keys": [] }
+AP-CHECK { "id": 1023, "name": "E1M7 - Time Bomb of the Ancients [W]", "pos": ["E1M7",-6540,2584,-128], "keys": [] }
+AP-CHECK { "id": 987, "name": "E1M7 - Inferno Orb", "pos": ["E1M7",-6360,2556,-120], "keys": [] }
+AP-CHECK { "id": 990, "name": "E1M7 - Morph Ovum", "pos": ["E1M7",-2272,3168,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1010, "name": "E1M7 - Secret 2463", "pos": ["E1M7","secret","sector",2463], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 873, "name": "E1M7 - Claw Orbs [-1256,3056]", "pos": ["E1M7",-1256,3056,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 872, "name": "E1M7 - Claw Orbs [-1128,3064]", "pos": ["E1M7",-1128,3064,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 922, "name": "E1M7 - Crystal Vial [NE]", "pos": ["E1M7",-1096,3584,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 933, "name": "E1M7 - Energy Orb [-4144,5184]", "pos": ["E1M7",-4144,5184,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 900, "name": "E1M7 - Claw Orbs [NW]", "pos": ["E1M7",-4144,5184,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 965, "name": "E1M7 - Flame Orbs [-4864,5344]", "pos": ["E1M7",-4864,5344,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 967, "name": "E1M7 - Flame Orbs [-4896,5408]", "pos": ["E1M7",-4896,5408,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 966, "name": "E1M7 - Flame Orbs [-4864,5472]", "pos": ["E1M7",-4864,5472,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 978, "name": "E1M7 - Hellstaff Runes [-4288,5184]", "pos": ["E1M7",-4288,5184,-196], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 979, "name": "E1M7 - Hellstaff Runes [-4288,5632]", "pos": ["E1M7",-4288,5632,-196], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 954, "name": "E1M7 - Ethereal Arrows [-5016,5632]", "pos": ["E1M7",-5016,5632,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 917, "name": "E1M7 - Crystal Vial [-5100,5744]", "pos": ["E1M7",-5100,5744,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 988, "name": "E1M7 - Mace Spheres [NW]", "pos": ["E1M7",-5024,5184,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 916, "name": "E1M7 - Crystal Vial [-5100,5072]", "pos": ["E1M7",-5100,5072,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 935, "name": "E1M7 - Energy Orb [-4872,5648]", "pos": ["E1M7",-4872,5648,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 995, "name": "E1M7 - Quartz Flask [NW]", "pos": ["E1M7",-4576,5792,-60], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1004, "name": "E1M7 - Quiver of Ethereal Arrows [NW]", "pos": ["E1M7",-4872,5168,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 953, "name": "E1M7 - Ethereal Arrows [-4872,5168]", "pos": ["E1M7",-4872,5168,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 977, "name": "E1M7 - Hellstaff Runes [-4168,5616]", "pos": ["E1M7",-4168,5616,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 976, "name": "E1M7 - Hellstaff Runes [-4136,5664]", "pos": ["E1M7",-4136,5664,-68], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 962, "name": "E1M7 - Exit", "pos": ["E1M7","exit"], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1204, "name": "E1M8 - Time Bomb of the Ancients [SE]", "pos": ["E1M8",928,-1064,0], "keys": [] }
+AP-CHECK { "id": 1198, "name": "E1M8 - Time Bomb of the Ancients [1000,-896]", "pos": ["E1M8",1000,-896,0], "keys": [] }
+AP-CHECK { "id": 1203, "name": "E1M8 - Time Bomb of the Ancients [904,-936]", "pos": ["E1M8",904,-936,0], "keys": [] }
+AP-CHECK { "id": 1061, "name": "E1M8 - Crystal Vial [1272,-96]", "pos": ["E1M8",1272,-96,56], "keys": [] }
+AP-CHECK { "id": 1062, "name": "E1M8 - Crystal Vial [1312,-128]", "pos": ["E1M8",1312,-128,56], "keys": [] }
+AP-CHECK { "id": 1111, "name": "E1M8 - Ethereal Arrows [1416,-848]", "pos": ["E1M8",1416,-848,160], "keys": [] }
+AP-CHECK { "id": 1042, "name": "E1M8 - Claw Orbs [1352,-1048]", "pos": ["E1M8",1352,-1048,160], "keys": [] }
+AP-CHECK { "id": 1041, "name": "E1M8 - Claw Orbs [1264,-1136]", "pos": ["E1M8",1264,-1136,160], "keys": [] }
+AP-CHECK { "id": 1040, "name": "E1M8 - Claw Orbs [1176,-1224]", "pos": ["E1M8",1176,-1224,160], "keys": [] }
+AP-CHECK { "id": 1115, "name": "E1M8 - Ethereal Arrows [968,-1288]", "pos": ["E1M8",968,-1288,160], "keys": [] }
+AP-CHECK { "id": 1133, "name": "E1M8 - Flame Orbs [448,-1280]", "pos": ["E1M8",448,-1280,160], "keys": [] }
+AP-CHECK { "id": 1130, "name": "E1M8 - Flame Orbs [384,-1280]", "pos": ["E1M8",384,-1280,160], "keys": [] }
+AP-CHECK { "id": 1063, "name": "E1M8 - Crystal Vial [312,-1320]", "pos": ["E1M8",312,-1320,160], "keys": [] }
+AP-CHECK { "id": 1066, "name": "E1M8 - Crystal Vial [520,-1320]", "pos": ["E1M8",520,-1320,160], "keys": [] }
+AP-CHECK { "id": 1201, "name": "E1M8 - Time Bomb of the Ancients [1392,-120]", "pos": ["E1M8",1392,-120,160], "keys": [] }
+AP-CHECK { "id": 1202, "name": "E1M8 - Time Bomb of the Ancients [1416,-96]", "pos": ["E1M8",1416,-96,160], "keys": [] }
+AP-CHECK { "id": 1200, "name": "E1M8 - Time Bomb of the Ancients [1368,-96]", "pos": ["E1M8",1368,-96,160], "keys": [] }
+AP-CHECK { "id": 1199, "name": "E1M8 - Time Bomb of the Ancients [1112,-856]", "pos": ["E1M8",1112,-856,0], "keys": [] }
+AP-CHECK { "id": 1085, "name": "E1M8 - Energy Orb [400,-784]", "pos": ["E1M8",400,-784,-10], "keys": [] }
+AP-CHECK { "id": 1086, "name": "E1M8 - Energy Orb [408,-712]", "pos": ["E1M8",408,-712,-10], "keys": [] }
+AP-CHECK { "id": 1047, "name": "E1M8 - Claw Orbs [408,-712]", "pos": ["E1M8",408,-712,-10], "keys": [] }
+AP-CHECK { "id": 1084, "name": "E1M8 - Energy Orb [376,-632]", "pos": ["E1M8",376,-632,-10], "keys": [] }
+AP-CHECK { "id": 1082, "name": "E1M8 - Energy Orb [288,-608]", "pos": ["E1M8",288,-608,-10], "keys": [] }
+AP-CHECK { "id": 1080, "name": "E1M8 - Energy Orb [200,-632]", "pos": ["E1M8",200,-632,-10], "keys": [] }
+AP-CHECK { "id": 1043, "name": "E1M8 - Claw Orbs [200,-632]", "pos": ["E1M8",200,-632,-10], "keys": [] }
+AP-CHECK { "id": 1078, "name": "E1M8 - Energy Orb [160,-712]", "pos": ["E1M8",160,-712,-10], "keys": [] }
+AP-CHECK { "id": 1079, "name": "E1M8 - Energy Orb [176,-808]", "pos": ["E1M8",176,-808,-10], "keys": [] }
+AP-CHECK { "id": 1081, "name": "E1M8 - Energy Orb [248,-856]", "pos": ["E1M8",248,-856,-10], "keys": [] }
+AP-CHECK { "id": 1046, "name": "E1M8 - Claw Orbs [248,-856]", "pos": ["E1M8",248,-856,-10], "keys": [] }
+AP-CHECK { "id": 1083, "name": "E1M8 - Energy Orb [344,-856]", "pos": ["E1M8",344,-856,-10], "keys": [] }
+AP-CHECK { "id": 1068, "name": "E1M8 - Dragon Claw", "pos": ["E1M8",288,-736,-6], "keys": [] }
+AP-CHECK { "id": 1208, "name": "E1M8 - Wand Crystals [16,-536]", "pos": ["E1M8",16,-536,-8], "keys": [] }
+AP-CHECK { "id": 1209, "name": "E1M8 - Wand Crystals [8,-416]", "pos": ["E1M8",8,-416,-10], "keys": [] }
+AP-CHECK { "id": 1099, "name": "E1M8 - Ethereal Arrows [-168,-664]", "pos": ["E1M8",-168,-664,-10], "keys": [] }
+AP-CHECK { "id": 1180, "name": "E1M8 - Quiver of Ethereal Arrows [E]", "pos": ["E1M8",-160,-736,-10], "keys": [] }
+AP-CHECK { "id": 1118, "name": "E1M8 - Ethereal Arrows [S]", "pos": ["E1M8",-176,-808,-10], "keys": [] }
+AP-CHECK { "id": 1100, "name": "E1M8 - Ethereal Arrows [-224,-856]", "pos": ["E1M8",-224,-856,-10], "keys": [] }
+AP-CHECK { "id": 1182, "name": "E1M8 - Quiver of Ethereal Arrows [SE]", "pos": ["E1M8",-236,-856,-10], "keys": [] }
+AP-CHECK { "id": 1184, "name": "E1M8 - Quiver of Ethereal Arrows [S]", "pos": ["E1M8",-296,-864,-10], "keys": [] }
+AP-CHECK { "id": 1103, "name": "E1M8 - Ethereal Arrows [-352,-840]", "pos": ["E1M8",-352,-840,-10], "keys": [] }
+AP-CHECK { "id": 1183, "name": "E1M8 - Quiver of Ethereal Arrows [SW]", "pos": ["E1M8",-391,-820,-10], "keys": [] }
+AP-CHECK { "id": 1104, "name": "E1M8 - Ethereal Arrows [-400,-792]", "pos": ["E1M8",-400,-792,-10], "keys": [] }
+AP-CHECK { "id": 1185, "name": "E1M8 - Quiver of Ethereal Arrows [W]", "pos": ["E1M8",-424,-720,-10], "keys": [] }
+AP-CHECK { "id": 1105, "name": "E1M8 - Ethereal Arrows [-416,-704]", "pos": ["E1M8",-416,-704,-10], "keys": [] }
+AP-CHECK { "id": 1181, "name": "E1M8 - Quiver of Ethereal Arrows [NW]", "pos": ["E1M8",-406,-681,-10], "keys": [] }
+AP-CHECK { "id": 1102, "name": "E1M8 - Ethereal Arrows [-352,-632]", "pos": ["E1M8",-352,-632,-10], "keys": [] }
+AP-CHECK { "id": 1179, "name": "E1M8 - Quiver of Ethereal Arrows [-288,-608]", "pos": ["E1M8",-288,-608,-10], "keys": [] }
+AP-CHECK { "id": 1178, "name": "E1M8 - Quiver of Ethereal Arrows [-265,-607]", "pos": ["E1M8",-265,-607,-10], "keys": [] }
+AP-CHECK { "id": 1101, "name": "E1M8 - Ethereal Arrows [-240,-616]", "pos": ["E1M8",-240,-616,-10], "keys": [] }
+AP-CHECK { "id": 1119, "name": "E1M8 - Ethereal Crossbow", "pos": ["E1M8",-288,-736,-6], "keys": [] }
+AP-CHECK { "id": 1207, "name": "E1M8 - Wand Crystals [0,-944]", "pos": ["E1M8",0,-944,-8], "keys": [] }
+AP-CHECK { "id": 1206, "name": "E1M8 - Wand Crystals [0,-1056]", "pos": ["E1M8",0,-1056,-10], "keys": [] }
+AP-CHECK { "id": 1195, "name": "E1M8 - Time Bomb of the Ancients [-808,-1080]", "pos": ["E1M8",-808,-1080,-8], "keys": [] }
+AP-CHECK { "id": 1196, "name": "E1M8 - Time Bomb of the Ancients [-856,-1088]", "pos": ["E1M8",-856,-1088,-8], "keys": [] }
+AP-CHECK { "id": 1197, "name": "E1M8 - Time Bomb of the Ancients [-888,-1120]", "pos": ["E1M8",-888,-1120,-8], "keys": [] }
+AP-CHECK { "id": 1192, "name": "E1M8 - Time Bomb of the Ancients [-1224,-728]", "pos": ["E1M8",-1224,-728,-8], "keys": [] }
+AP-CHECK { "id": 1191, "name": "E1M8 - Time Bomb of the Ancients [-1216,-688]", "pos": ["E1M8",-1216,-688,-8], "keys": [] }
+AP-CHECK { "id": 1194, "name": "E1M8 - Time Bomb of the Ancients [-1248,-584]", "pos": ["E1M8",-1248,-584,24], "keys": [] }
+AP-CHECK { "id": 1193, "name": "E1M8 - Time Bomb of the Ancients [-1232,-904]", "pos": ["E1M8",-1232,-904,24], "keys": [] }
+AP-CHECK { "id": 1159, "name": "E1M8 - Inferno Orb [-1280,-912]", "pos": ["E1M8",-1280,-912,-8], "keys": [] }
+AP-CHECK { "id": 1174, "name": "E1M8 - Quartz Flask [-96,128]", "pos": ["E1M8",-96,128,-72], "keys": [] }
+AP-CHECK { "id": 1070, "name": "E1M8 - Energy Orb [-136,176]", "pos": ["E1M8",-136,176,-72], "keys": [] }
+AP-CHECK { "id": 1033, "name": "E1M8 - Claw Orbs [-120,216]", "pos": ["E1M8",-120,216,-72], "keys": [] }
+AP-CHECK { "id": 1069, "name": "E1M8 - Energy Orb [-104,232]", "pos": ["E1M8",-104,232,-72], "keys": [] }
+AP-CHECK { "id": 1039, "name": "E1M8 - Claw Orbs [-88,248]", "pos": ["E1M8",-88,248,-72], "keys": [] }
+AP-CHECK { "id": 1124, "name": "E1M8 - Flame Orbs [-96,384]", "pos": ["E1M8",-96,384,-64], "keys": [] }
+AP-CHECK { "id": 1123, "name": "E1M8 - Flame Orbs [-48,384]", "pos": ["E1M8",-48,384,-64], "keys": [] }
+AP-CHECK { "id": 1125, "name": "E1M8 - Flame Orbs [0,384]", "pos": ["E1M8",0,384,-64], "keys": [] }
+AP-CHECK { "id": 1135, "name": "E1M8 - Flame Orbs [48,384]", "pos": ["E1M8",48,384,-64], "keys": [] }
+AP-CHECK { "id": 1140, "name": "E1M8 - Flame Orbs [96,384]", "pos": ["E1M8",96,384,-64], "keys": [] }
+AP-CHECK { "id": 1031, "name": "E1M8 - Bag of Holding", "pos": ["E1M8",0,272,-76], "keys": [] }
+AP-CHECK { "id": 1087, "name": "E1M8 - Energy Orb [48,264]", "pos": ["E1M8",48,264,-76], "keys": [] }
+AP-CHECK { "id": 1071, "name": "E1M8 - Energy Orb [-48,264]", "pos": ["E1M8",-48,264,-76], "keys": [] }
+AP-CHECK { "id": 1050, "name": "E1M8 - Claw Orbs [88,248]", "pos": ["E1M8",88,248,-72], "keys": [] }
+AP-CHECK { "id": 1076, "name": "E1M8 - Energy Orb [104,232]", "pos": ["E1M8",104,232,-72], "keys": [] }
+AP-CHECK { "id": 1051, "name": "E1M8 - Claw Orbs [Center]", "pos": ["E1M8",120,216,-72], "keys": [] }
+AP-CHECK { "id": 1077, "name": "E1M8 - Energy Orb [136,176]", "pos": ["E1M8",136,176,-72], "keys": [] }
+AP-CHECK { "id": 1175, "name": "E1M8 - Quartz Flask [Center]", "pos": ["E1M8",96,128,-72], "keys": [] }
+AP-CHECK { "id": 1110, "name": "E1M8 - Ethereal Arrows [136,80]", "pos": ["E1M8",136,80,-76], "keys": [] }
+AP-CHECK { "id": 1108, "name": "E1M8 - Ethereal Arrows [104,24]", "pos": ["E1M8",104,24,-76], "keys": [] }
+AP-CHECK { "id": 1112, "name": "E1M8 - Ethereal Arrows [48,-8]", "pos": ["E1M8",48,-8,-76], "keys": [] }
+AP-CHECK { "id": 1190, "name": "E1M8 - Silver Shield [S]", "pos": ["E1M8",0,-16,-72], "keys": [] }
+AP-CHECK { "id": 1106, "name": "E1M8 - Ethereal Arrows [-48,-8]", "pos": ["E1M8",-48,-8,-72], "keys": [] }
+AP-CHECK { "id": 1094, "name": "E1M8 - Ethereal Arrows [-104,24]", "pos": ["E1M8",-104,24,-72], "keys": [] }
+AP-CHECK { "id": 1098, "name": "E1M8 - Ethereal Arrows [-136,80]", "pos": ["E1M8",-136,80,-76], "keys": [] }
+AP-CHECK { "id": 1139, "name": "E1M8 - Flame Orbs [728,608]", "pos": ["E1M8",728,608,-10], "keys": [] }
+AP-CHECK { "id": 1147, "name": "E1M8 - Greater Runes [NE]", "pos": ["E1M8",632,592,-10], "keys": [] }
+AP-CHECK { "id": 1136, "name": "E1M8 - Flame Orbs [536,640]", "pos": ["E1M8",536,640,-10], "keys": [] }
+AP-CHECK { "id": 1113, "name": "E1M8 - Ethereal Arrows [512,728]", "pos": ["E1M8",512,728,-10], "keys": [] }
+AP-CHECK { "id": 1137, "name": "E1M8 - Flame Orbs [552,816]", "pos": ["E1M8",552,816,-10], "keys": [] }
+AP-CHECK { "id": 1091, "name": "E1M8 - Energy Orb [NE]", "pos": ["E1M8",624,832,-10], "keys": [] }
+AP-CHECK { "id": 1049, "name": "E1M8 - Claw Orbs [624,832]", "pos": ["E1M8",624,832,-10], "keys": [] }
+AP-CHECK { "id": 1138, "name": "E1M8 - Flame Orbs [704,824]", "pos": ["E1M8",704,824,-10], "keys": [] }
+AP-CHECK { "id": 1114, "name": "E1M8 - Ethereal Arrows [752,744]", "pos": ["E1M8",752,744,-10], "keys": [] }
+AP-CHECK { "id": 1072, "name": "E1M8 - Energy Orb [-560,592]", "pos": ["E1M8",-560,592,-10], "keys": [] }
+AP-CHECK { "id": 1037, "name": "E1M8 - Claw Orbs [-560,592]", "pos": ["E1M8",-560,592,-10], "keys": [] }
+AP-CHECK { "id": 1154, "name": "E1M8 - Hellstaff Runes [-504,672]", "pos": ["E1M8",-504,672,-10], "keys": [] }
+AP-CHECK { "id": 1164, "name": "E1M8 - Inferno Orb [N]", "pos": ["E1M8",-520,768,-10], "keys": [] }
+AP-CHECK { "id": 1155, "name": "E1M8 - Hellstaff Runes [-608,832]", "pos": ["E1M8",-608,832,-10], "keys": [] }
+AP-CHECK { "id": 1074, "name": "E1M8 - Energy Orb [-712,808]", "pos": ["E1M8",-712,808,-10], "keys": [] }
+AP-CHECK { "id": 1038, "name": "E1M8 - Claw Orbs [-712,808]", "pos": ["E1M8",-712,808,-10], "keys": [] }
+AP-CHECK { "id": 1157, "name": "E1M8 - Hellstaff Runes [-768,736]", "pos": ["E1M8",-768,736,-10], "keys": [] }
+AP-CHECK { "id": 1107, "name": "E1M8 - Ethereal Arrows [-736,608]", "pos": ["E1M8",-736,608,-10], "keys": [] }
+AP-CHECK { "id": 1156, "name": "E1M8 - Hellstaff Runes [-648,576]", "pos": ["E1M8",-648,576,-10], "keys": [] }
+AP-CHECK { "id": 1059, "name": "E1M8 - Crystal Vial [-880,768]", "pos": ["E1M8",-880,768,-8], "keys": [] }
+AP-CHECK { "id": 1057, "name": "E1M8 - Crystal Vial [-832,808]", "pos": ["E1M8",-832,808,-8], "keys": [] }
+AP-CHECK { "id": 1056, "name": "E1M8 - Crystal Vial [-776,832]", "pos": ["E1M8",-776,832,-8], "keys": [] }
+AP-CHECK { "id": 1109, "name": "E1M8 - Ethereal Arrows [1120,192]", "pos": ["E1M8",1120,192,-8], "keys": [] }
+AP-CHECK { "id": 1116, "name": "E1M8 - Ethereal Arrows [E]", "pos": ["E1M8",1120,64,-8], "keys": [] }
+AP-CHECK { "id": 1067, "name": "E1M8 - Crystal Vial [NE]", "pos": ["E1M8",1616,688,-64], "keys": [] }
+AP-CHECK { "id": 1128, "name": "E1M8 - Flame Orbs [1352,384]", "pos": ["E1M8",1352,384,-96], "keys": [] }
+AP-CHECK { "id": 1168, "name": "E1M8 - Phoenix Rod", "pos": ["E1M8",1320,416,-96], "keys": [] }
+AP-CHECK { "id": 1126, "name": "E1M8 - Flame Orbs [1288,384]", "pos": ["E1M8",1288,384,-96], "keys": [] }
+AP-CHECK { "id": 1127, "name": "E1M8 - Flame Orbs [1288,448]", "pos": ["E1M8",1288,448,-96], "keys": [] }
+AP-CHECK { "id": 1129, "name": "E1M8 - Flame Orbs [1352,448]", "pos": ["E1M8",1352,448,-96], "keys": [] }
+AP-CHECK { "id": 1090, "name": "E1M8 - Energy Orb [E]", "pos": ["E1M8",1280,504,-96], "keys": [] }
+AP-CHECK { "id": 1176, "name": "E1M8 - Quartz Flask [NE]", "pos": ["E1M8",1272,712,-96], "keys": [] }
+AP-CHECK { "id": 1188, "name": "E1M8 - Secret 360", "pos": ["E1M8","secret","sector",360], "keys": [] }
+AP-CHECK { "id": 1167, "name": "E1M8 - Mystic Urn", "pos": ["E1M8",1392,0,184], "keys": [] }
+AP-CHECK { "id": 1131, "name": "E1M8 - Flame Orbs [384,-1376]", "pos": ["E1M8",384,-1376,0], "keys": [] }
+AP-CHECK { "id": 1165, "name": "E1M8 - Inferno Orb [SE]", "pos": ["E1M8",416,-1376,0], "keys": [] }
+AP-CHECK { "id": 1132, "name": "E1M8 - Flame Orbs [416,-1392]", "pos": ["E1M8",416,-1392,0], "keys": [] }
+AP-CHECK { "id": 1064, "name": "E1M8 - Crystal Vial [360,-1416]", "pos": ["E1M8",360,-1416,0], "keys": [] }
+AP-CHECK { "id": 1065, "name": "E1M8 - Crystal Vial [472,-1416]", "pos": ["E1M8",472,-1416,0], "keys": [] }
+AP-CHECK { "id": 1134, "name": "E1M8 - Flame Orbs [448,-1376]", "pos": ["E1M8",448,-1376,0], "keys": [] }
+AP-CHECK { "id": 1169, "name": "E1M8 - Quartz Flask [-1024,128]", "pos": ["E1M8",-1024,128,0], "keys": [] }
+AP-CHECK { "id": 1058, "name": "E1M8 - Crystal Vial [-864,328]", "pos": ["E1M8",-864,328,0], "keys": [] }
+AP-CHECK { "id": 1060, "name": "E1M8 - Crystal Vial [-896,344]", "pos": ["E1M8",-896,344,0], "keys": [] }
+AP-CHECK { "id": 1095, "name": "E1M8 - Ethereal Arrows [-1104,48]", "pos": ["E1M8",-1104,48,0], "keys": [] }
+AP-CHECK { "id": 1122, "name": "E1M8 - Flame Orbs [-1112,184]", "pos": ["E1M8",-1112,184,0], "keys": [] }
+AP-CHECK { "id": 1121, "name": "E1M8 - Flame Orbs [-1096,208]", "pos": ["E1M8",-1096,208,0], "keys": [] }
+AP-CHECK { "id": 1097, "name": "E1M8 - Ethereal Arrows [-1344,320]", "pos": ["E1M8",-1344,320,160], "keys": [] }
+AP-CHECK { "id": 1093, "name": "E1M8 - Energy Orb [W]", "pos": ["E1M8",-1344,128,160], "keys": [] }
+AP-CHECK { "id": 1096, "name": "E1M8 - Ethereal Arrows [-1344,-64]", "pos": ["E1M8",-1344,-64,160], "keys": [] }
+AP-CHECK { "id": 1153, "name": "E1M8 - Hellstaff Runes [-448,-1280]", "pos": ["E1M8",-448,-1280,160], "keys": [] }
+AP-CHECK { "id": 1149, "name": "E1M8 - Hellstaff", "pos": ["E1M8",-416,-1248,160], "keys": [] }
+AP-CHECK { "id": 1150, "name": "E1M8 - Hellstaff Runes [-384,-1280]", "pos": ["E1M8",-384,-1280,160], "keys": [] }
+AP-CHECK { "id": 1171, "name": "E1M8 - Quartz Flask [-312,-1320]", "pos": ["E1M8",-312,-1320,160], "keys": [] }
+AP-CHECK { "id": 1172, "name": "E1M8 - Quartz Flask [-520,-1320]", "pos": ["E1M8",-520,-1320,160], "keys": [] }
+AP-CHECK { "id": 1032, "name": "E1M8 - Blue Key", "pos": ["E1M8",0,-736,120], "keys": [] }
+AP-CHECK { "id": 1152, "name": "E1M8 - Hellstaff Runes [-440,-1376]", "pos": ["E1M8",-440,-1376,0], "keys": [] }
+AP-CHECK { "id": 1151, "name": "E1M8 - Hellstaff Runes [-392,-1376]", "pos": ["E1M8",-392,-1376,0], "keys": [] }
+AP-CHECK { "id": 1148, "name": "E1M8 - Greater Runes [SW]", "pos": ["E1M8",-416,-1376,0], "keys": [] }
+AP-CHECK { "id": 1055, "name": "E1M8 - Crystal Vial [-472,-1416]", "pos": ["E1M8",-472,-1416,0], "keys": [] }
+AP-CHECK { "id": 1054, "name": "E1M8 - Crystal Vial [-360,-1416]", "pos": ["E1M8",-360,-1416,0], "keys": [] }
+AP-CHECK { "id": 1186, "name": "E1M8 - Secret 1685", "pos": ["E1M8","secret","sector",1685], "keys": [] }
+AP-CHECK { "id": 1142, "name": "E1M8 - Gauntlets of the Necromancer", "pos": ["E1M8",-960,960,104], "keys": [] }
+AP-CHECK { "id": 1053, "name": "E1M8 - Crystal Vial [-1216,-200]", "pos": ["E1M8",-1216,-200,160], "keys": [] }
+AP-CHECK { "id": 1052, "name": "E1M8 - Crystal Vial [-1024,-200]", "pos": ["E1M8",-1024,-200,160], "keys": [] }
+AP-CHECK { "id": 1166, "name": "E1M8 - Inferno Orb [W]", "pos": ["E1M8",-896,-240,160], "keys": [] }
+AP-CHECK { "id": 1189, "name": "E1M8 - Silver Shield [N]", "pos": ["E1M8",0,135,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1117, "name": "E1M8 - Ethereal Arrows [N]", "pos": ["E1M8",256,384,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1170, "name": "E1M8 - Quartz Flask [-256,384]", "pos": ["E1M8",-256,384,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1158, "name": "E1M8 - Hellstaff Runes [Center]", "pos": ["E1M8",-256,-128,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1075, "name": "E1M8 - Energy Orb [-768,-576]", "pos": ["E1M8",-768,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1173, "name": "E1M8 - Quartz Flask [-704,-576]", "pos": ["E1M8",-704,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1073, "name": "E1M8 - Energy Orb [-640,-576]", "pos": ["E1M8",-640,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1141, "name": "E1M8 - Flame Orbs [Center]", "pos": ["E1M8",256,-128,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1160, "name": "E1M8 - Inferno Orb [-664,-520]", "pos": ["E1M8",-664,-520,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1144, "name": "E1M8 - Greater Runes [-744,-520]", "pos": ["E1M8",-744,-520,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1161, "name": "E1M8 - Inferno Orb [-744,-632]", "pos": ["E1M8",-744,-632,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1143, "name": "E1M8 - Greater Runes [-664,-632]", "pos": ["E1M8",-664,-632,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1089, "name": "E1M8 - Energy Orb [664,-632]", "pos": ["E1M8",664,-632,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1163, "name": "E1M8 - Inferno Orb [744,-632]", "pos": ["E1M8",744,-632,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1146, "name": "E1M8 - Greater Runes [768,-576]", "pos": ["E1M8",768,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1177, "name": "E1M8 - Quartz Flask [SE]", "pos": ["E1M8",704,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1162, "name": "E1M8 - Inferno Orb [744,-520]", "pos": ["E1M8",744,-520,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1088, "name": "E1M8 - Energy Orb [664,-520]", "pos": ["E1M8",664,-520,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1145, "name": "E1M8 - Greater Runes [640,-576]", "pos": ["E1M8",640,-576,0], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1092, "name": "E1M8 - Energy Orb [N]", "pos": ["E1M8",0,544,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1036, "name": "E1M8 - Claw Orbs [-48,608]", "pos": ["E1M8",-48,608,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1035, "name": "E1M8 - Claw Orbs [-32,688]", "pos": ["E1M8",-32,688,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1044, "name": "E1M8 - Claw Orbs [24,744]", "pos": ["E1M8",24,744,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1048, "name": "E1M8 - Claw Orbs [56,808]", "pos": ["E1M8",56,808,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1045, "name": "E1M8 - Claw Orbs [24,872]", "pos": ["E1M8",24,872,-64], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1034, "name": "E1M8 - Claw Orbs [-16,944]", "pos": ["E1M8",-16,944,-56], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1205, "name": "E1M8 - Tome of Power", "pos": ["E1M8",1376,792,96], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1187, "name": "E1M8 - Secret 2151", "pos": ["E1M8","secret","sector",2151], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1120, "name": "E1M8 - Exit", "pos": ["E1M8","exit"], "keys": ["KeyBlue"] }
+AP-CHECK { "id": 1403, "name": "E1M9 - Wand Crystals [3024,-616]", "pos": ["E1M9",3024,-616,-12], "keys": [] }
+AP-CHECK { "id": 1405, "name": "E1M9 - Wand Crystals [3528,-608]", "pos": ["E1M9",3528,-608,-12], "keys": [] }
+AP-CHECK { "id": 1221, "name": "E1M9 - Claw Orbs [3792,-808]", "pos": ["E1M9",3792,-808,-12], "keys": [] }
+AP-CHECK { "id": 1315, "name": "E1M9 - Ethereal Crossbow [S]", "pos": ["E1M9",4096,-384,0], "keys": [] }
+AP-CHECK { "id": 1290, "name": "E1M9 - Ethereal Arrows [3728,-456]", "pos": ["E1M9",3728,-456,-12], "keys": [] }
+AP-CHECK { "id": 1404, "name": "E1M9 - Wand Crystals [3264,-472]", "pos": ["E1M9",3264,-472,-12], "keys": [] }
+AP-CHECK { "id": 1246, "name": "E1M9 - Crystal Vial [3776,-2016]", "pos": ["E1M9",3776,-2016,40], "keys": [] }
+AP-CHECK { "id": 1247, "name": "E1M9 - Crystal Vial [3904,-2016]", "pos": ["E1M9",3904,-2016,40], "keys": [] }
+AP-CHECK { "id": 1392, "name": "E1M9 - Silver Shield [SW]", "pos": ["E1M9",3840,-1824,65], "keys": [] }
+AP-CHECK { "id": 1368, "name": "E1M9 - Mace Spheres [SW]", "pos": ["E1M9",4000,-1512,26], "keys": [] }
+AP-CHECK { "id": 1331, "name": "E1M9 - Flame Orbs [S]", "pos": ["E1M9",4000,-1384,26], "keys": [] }
+AP-CHECK { "id": 1222, "name": "E1M9 - Claw Orbs [4000,-1256]", "pos": ["E1M9",4000,-1256,26], "keys": [] }
+AP-CHECK { "id": 1289, "name": "E1M9 - Ethereal Arrows [3680,-1512]", "pos": ["E1M9",3680,-1512,26], "keys": [] }
+AP-CHECK { "id": 1407, "name": "E1M9 - Wand Crystals [SW]", "pos": ["E1M9",3680,-1384,26], "keys": [] }
+AP-CHECK { "id": 1352, "name": "E1M9 - Hellstaff Runes [S]", "pos": ["E1M9",3680,-1256,26], "keys": [] }
+AP-CHECK { "id": 1381, "name": "E1M9 - Quiver of Ethereal Arrows [4672,-384]", "pos": ["E1M9",4672,-384,-64], "keys": [] }
+AP-CHECK { "id": 1294, "name": "E1M9 - Ethereal Arrows [4672,-384]", "pos": ["E1M9",4672,-384,-64], "keys": [] }
+AP-CHECK { "id": 1249, "name": "E1M9 - Crystal Vial [5408,-320]", "pos": ["E1M9",5408,-320,-64], "keys": [] }
+AP-CHECK { "id": 1396, "name": "E1M9 - Time Bomb of the Ancients [5408,-384]", "pos": ["E1M9",5408,-384,-64], "keys": [] }
+AP-CHECK { "id": 1250, "name": "E1M9 - Crystal Vial [5408,-448]", "pos": ["E1M9",5408,-448,-64], "keys": [] }
+AP-CHECK { "id": 1298, "name": "E1M9 - Ethereal Arrows [5856,-544]", "pos": ["E1M9",5856,-544,-96], "keys": [] }
+AP-CHECK { "id": 1351, "name": "E1M9 - Hellstaff Runes [SE]", "pos": ["E1M9",5888,-384,-96], "keys": [] }
+AP-CHECK { "id": 1297, "name": "E1M9 - Ethereal Arrows [5856,-224]", "pos": ["E1M9",5856,-224,-96], "keys": [] }
+AP-CHECK { "id": 1286, "name": "E1M9 - Energy Orb [S]", "pos": ["E1M9",4896,-912,-80], "keys": [] }
+AP-CHECK { "id": 1382, "name": "E1M9 - Quiver of Ethereal Arrows [4896,144]", "pos": ["E1M9",4896,144,-80], "keys": [] }
+AP-CHECK { "id": 1270, "name": "E1M9 - Energy Orb [3328,1280]", "pos": ["E1M9",3328,1280,-4], "keys": [] }
+AP-CHECK { "id": 1267, "name": "E1M9 - Energy Orb [3200,1280]", "pos": ["E1M9",3200,1280,-4], "keys": [] }
+AP-CHECK { "id": 1264, "name": "E1M9 - Dragon Claw [S]", "pos": ["E1M9",3264,1216,-4], "keys": [] }
+AP-CHECK { "id": 1269, "name": "E1M9 - Energy Orb [3328,1152]", "pos": ["E1M9",3328,1152,-4], "keys": [] }
+AP-CHECK { "id": 1266, "name": "E1M9 - Energy Orb [3200,1152]", "pos": ["E1M9",3200,1152,-4], "keys": [] }
+AP-CHECK { "id": 1402, "name": "E1M9 - Wand Crystals [2016,1080]", "pos": ["E1M9",2016,1080,-24], "keys": [] }
+AP-CHECK { "id": 1401, "name": "E1M9 - Wand Crystals [1808,1160]", "pos": ["E1M9",1808,1160,-56], "keys": [] }
+AP-CHECK { "id": 1220, "name": "E1M9 - Claw Orbs [1536,1792]", "pos": ["E1M9",1536,1792,-136], "keys": [] }
+AP-CHECK { "id": 1219, "name": "E1M9 - Claw Orbs [1376,1808]", "pos": ["E1M9",1376,1808,-152], "keys": [] }
+AP-CHECK { "id": 1218, "name": "E1M9 - Claw Orbs [1256,1704]", "pos": ["E1M9",1256,1704,-168], "keys": [] }
+AP-CHECK { "id": 1295, "name": "E1M9 - Ethereal Arrows [480,352]", "pos": ["E1M9",480,352,-264], "keys": [] }
+AP-CHECK { "id": 1293, "name": "E1M9 - Ethereal Arrows [424,344]", "pos": ["E1M9",424,344,-264], "keys": [] }
+AP-CHECK { "id": 1254, "name": "E1M9 - Crystal Vial [64,280]", "pos": ["E1M9",64,280,-248], "keys": [] }
+AP-CHECK { "id": 1212, "name": "E1M9 - Claw Orbs [-584,496]", "pos": ["E1M9",-584,496,-248], "keys": [] }
+AP-CHECK { "id": 1213, "name": "E1M9 - Claw Orbs [-616,512]", "pos": ["E1M9",-616,512,-248], "keys": [] }
+AP-CHECK { "id": 1214, "name": "E1M9 - Claw Orbs [-640,528]", "pos": ["E1M9",-640,528,-248], "keys": [] }
+AP-CHECK { "id": 1335, "name": "E1M9 - Hellstaff Runes [-288,1152]", "pos": ["E1M9",-288,1152,-264], "keys": [] }
+AP-CHECK { "id": 1386, "name": "E1M9 - Quiver of Ethereal Arrows [W]", "pos": ["E1M9",64,776,-264], "keys": [] }
+AP-CHECK { "id": 1304, "name": "E1M9 - Ethereal Arrows [64,784]", "pos": ["E1M9",64,784,-264], "keys": [] }
+AP-CHECK { "id": 1303, "name": "E1M9 - Ethereal Arrows [64,776]", "pos": ["E1M9",64,776,-264], "keys": [] }
+AP-CHECK { "id": 1302, "name": "E1M9 - Ethereal Arrows [64,768]", "pos": ["E1M9",64,768,-264], "keys": [] }
+AP-CHECK { "id": 1379, "name": "E1M9 - Quartz Flask [SW]", "pos": ["E1M9",480,1152,-264], "keys": [] }
+AP-CHECK { "id": 1292, "name": "E1M9 - Ethereal Arrows [416,1152]", "pos": ["E1M9",416,1152,-264], "keys": [] }
+AP-CHECK { "id": 1237, "name": "E1M9 - Crystal Vial [-48,1040]", "pos": ["E1M9",-48,1040,-120], "keys": [] }
+AP-CHECK { "id": 1327, "name": "E1M9 - Flame Orbs [64,992]", "pos": ["E1M9",64,992,-120], "keys": [] }
+AP-CHECK { "id": 1265, "name": "E1M9 - Energy Orb [176,1040]", "pos": ["E1M9",176,1040,-120], "keys": [] }
+AP-CHECK { "id": 1322, "name": "E1M9 - Flame Orbs [208,1096]", "pos": ["E1M9",208,1096,-120], "keys": [] }
+AP-CHECK { "id": 1371, "name": "E1M9 - Phoenix Rod", "pos": ["E1M9",216,1152,-120], "keys": [] }
+AP-CHECK { "id": 1323, "name": "E1M9 - Flame Orbs [208,1208]", "pos": ["E1M9",208,1208,-120], "keys": [] }
+AP-CHECK { "id": 1288, "name": "E1M9 - Ethereal Arrows [176,1264]", "pos": ["E1M9",176,1264,-120], "keys": [] }
+AP-CHECK { "id": 1326, "name": "E1M9 - Flame Orbs [64,1312]", "pos": ["E1M9",64,1312,-120], "keys": [] }
+AP-CHECK { "id": 1238, "name": "E1M9 - Crystal Vial [-48,1264]", "pos": ["E1M9",-48,1264,-120], "keys": [] }
+AP-CHECK { "id": 1277, "name": "E1M9 - Energy Orb [64,1528]", "pos": ["E1M9",64,1528,-264], "keys": [] }
+AP-CHECK { "id": 1318, "name": "E1M9 - Flame Orbs [-104,1168]", "pos": ["E1M9",-104,1168,-120], "keys": [] }
+AP-CHECK { "id": 1321, "name": "E1M9 - Flame Orbs [-96,1152]", "pos": ["E1M9",-96,1152,-120], "keys": [] }
+AP-CHECK { "id": 1320, "name": "E1M9 - Flame Orbs [-80,1144]", "pos": ["E1M9",-80,1144,-120], "keys": [] }
+AP-CHECK { "id": 1319, "name": "E1M9 - Flame Orbs [-112,1136]", "pos": ["E1M9",-112,1136,-120], "keys": [] }
+AP-CHECK { "id": 1244, "name": "E1M9 - Crystal Vial [3136,2200]", "pos": ["E1M9",3136,2200,0], "keys": [] }
+AP-CHECK { "id": 1245, "name": "E1M9 - Crystal Vial [3392,2200]", "pos": ["E1M9",3392,2200,0], "keys": [] }
+AP-CHECK { "id": 1268, "name": "E1M9 - Energy Orb [3264,2536]", "pos": ["E1M9",3264,2536,0], "keys": [] }
+AP-CHECK { "id": 1287, "name": "E1M9 - Ethereal Arrows [1256,3696]", "pos": ["E1M9",1256,3696,-16], "keys": [] }
+AP-CHECK { "id": 1217, "name": "E1M9 - Claw Orbs [1216,3744]", "pos": ["E1M9",1216,3744,-16], "keys": [] }
+AP-CHECK { "id": 1216, "name": "E1M9 - Claw Orbs [1192,3792]", "pos": ["E1M9",1192,3792,-16], "keys": [] }
+AP-CHECK { "id": 1215, "name": "E1M9 - Claw Orbs [1032,5128]", "pos": ["E1M9",1032,5128,-84], "keys": [] }
+AP-CHECK { "id": 1234, "name": "E1M9 - Claw Orbs [992,5144]", "pos": ["E1M9",992,5144,-84], "keys": [] }
+AP-CHECK { "id": 1336, "name": "E1M9 - Hellstaff Runes [-320,4176]", "pos": ["E1M9",-320,4176,-108], "keys": [] }
+AP-CHECK { "id": 1334, "name": "E1M9 - Greater Runes [W]", "pos": ["E1M9",-344,4168,-108], "keys": [] }
+AP-CHECK { "id": 1337, "name": "E1M9 - Hellstaff Runes [-360,4160]", "pos": ["E1M9",-360,4160,-108], "keys": [] }
+AP-CHECK { "id": 1354, "name": "E1M9 - Hellstaff [W]", "pos": ["E1M9",-406,4141,-108], "keys": [] }
+AP-CHECK { "id": 1239, "name": "E1M9 - Crystal Vial [-536,3976]", "pos": ["E1M9",-536,3976,-108], "keys": [] }
+AP-CHECK { "id": 1301, "name": "E1M9 - Ethereal Arrows [64,4440]", "pos": ["E1M9",64,4440,-76], "keys": [] }
+AP-CHECK { "id": 1240, "name": "E1M9 - Crystal Vial [-56,3952]", "pos": ["E1M9",-56,3952,-120], "keys": [] }
+AP-CHECK { "id": 1275, "name": "E1M9 - Energy Orb [576,4704]", "pos": ["E1M9",576,4704,-28], "keys": [] }
+AP-CHECK { "id": 1261, "name": "E1M9 - Crystal Vial [856,4536]", "pos": ["E1M9",856,4536,-28], "keys": [] }
+AP-CHECK { "id": 1325, "name": "E1M9 - Flame Orbs [280,3056]", "pos": ["E1M9",280,3056,16], "keys": [] }
+AP-CHECK { "id": 1324, "name": "E1M9 - Flame Orbs [240,3064]", "pos": ["E1M9",240,3064,16], "keys": [] }
+AP-CHECK { "id": 1338, "name": "E1M9 - Hellstaff Runes [200,3088]", "pos": ["E1M9",200,3088,16], "keys": [] }
+AP-CHECK { "id": 1291, "name": "E1M9 - Ethereal Arrows [384,3520]", "pos": ["E1M9",384,3520,64], "keys": [] }
+AP-CHECK { "id": 1344, "name": "E1M9 - Hellstaff Runes [544,3680]", "pos": ["E1M9",544,3680,64], "keys": [] }
+AP-CHECK { "id": 1339, "name": "E1M9 - Hellstaff Runes [224,3680]", "pos": ["E1M9",224,3680,64], "keys": [] }
+AP-CHECK { "id": 1241, "name": "E1M9 - Crystal Vial [192,3968]", "pos": ["E1M9",192,3968,40], "keys": [] }
+AP-CHECK { "id": 1395, "name": "E1M9 - Time Bomb of the Ancients [384,4040]", "pos": ["E1M9",384,4040,40], "keys": [] }
+AP-CHECK { "id": 1271, "name": "E1M9 - Energy Orb [384,3840]", "pos": ["E1M9",384,3840,64], "keys": [] }
+AP-CHECK { "id": 1332, "name": "E1M9 - Gauntlets of the Necromancer", "pos": ["E1M9",488,3240,-120], "keys": [] }
+AP-CHECK { "id": 1380, "name": "E1M9 - Quartz Flask [W]", "pos": ["E1M9",552,3216,-120], "keys": [] }
+AP-CHECK { "id": 1400, "name": "E1M9 - Time Bomb of the Ancients [W]", "pos": ["E1M9",608,3256,-120], "keys": [] }
+AP-CHECK { "id": 1255, "name": "E1M9 - Crystal Vial [688,4360]", "pos": ["E1M9",688,4360,-120], "keys": [] }
+AP-CHECK { "id": 1251, "name": "E1M9 - Crystal Vial [560,4488]", "pos": ["E1M9",560,4488,-120], "keys": [] }
+AP-CHECK { "id": 1236, "name": "E1M9 - Crystal Vial [-136,3200]", "pos": ["E1M9",-136,3200,-120], "keys": [] }
+AP-CHECK { "id": 1262, "name": "E1M9 - Crystal Vial [888,3072]", "pos": ["E1M9",888,3072,-120], "keys": [] }
+AP-CHECK { "id": 1378, "name": "E1M9 - Quartz Flask [Center]", "pos": ["E1M9",4592,3616,-8], "keys": [] }
+AP-CHECK { "id": 1272, "name": "E1M9 - Energy Orb [4624,2032]", "pos": ["E1M9",4624,2032,-264], "keys": [] }
+AP-CHECK { "id": 1273, "name": "E1M9 - Energy Orb [4656,2112]", "pos": ["E1M9",4656,2112,-264], "keys": [] }
+AP-CHECK { "id": 1274, "name": "E1M9 - Energy Orb [4720,2064]", "pos": ["E1M9",4720,2064,-264], "keys": [] }
+AP-CHECK { "id": 1223, "name": "E1M9 - Claw Orbs [6200,1984]", "pos": ["E1M9",6200,1984,-256], "keys": [] }
+AP-CHECK { "id": 1224, "name": "E1M9 - Claw Orbs [6232,1984]", "pos": ["E1M9",6232,1984,-256], "keys": [] }
+AP-CHECK { "id": 1225, "name": "E1M9 - Claw Orbs [6264,1984]", "pos": ["E1M9",6264,1984,-256], "keys": [] }
+AP-CHECK { "id": 1345, "name": "E1M9 - Hellstaff Runes [6528,1984]", "pos": ["E1M9",6528,1984,-256], "keys": [] }
+AP-CHECK { "id": 1346, "name": "E1M9 - Hellstaff Runes [6560,1984]", "pos": ["E1M9",6560,1984,-256], "keys": [] }
+AP-CHECK { "id": 1347, "name": "E1M9 - Hellstaff Runes [6592,1984]", "pos": ["E1M9",6592,1984,-256], "keys": [] }
+AP-CHECK { "id": 1248, "name": "E1M9 - Crystal Vial [5128,2192]", "pos": ["E1M9",5128,2192,-264], "keys": [] }
+AP-CHECK { "id": 1398, "name": "E1M9 - Time Bomb of the Ancients [Center]", "pos": ["E1M9",5200,2160,-264], "keys": [] }
+AP-CHECK { "id": 1366, "name": "E1M9 - Mace Spheres [Center]", "pos": ["E1M9",5160,2272,-264], "keys": [] }
+AP-CHECK { "id": 1388, "name": "E1M9 - Secret 3291", "pos": ["E1M9","secret","sector",3291], "keys": [] }
+AP-CHECK { "id": 1210, "name": "E1M9 - Bag of Holding", "pos": ["E1M9",6888,600,-256], "keys": [] }
+AP-CHECK { "id": 1280, "name": "E1M9 - Energy Orb [6864,2632]", "pos": ["E1M9",6864,2632,-236], "keys": [] }
+AP-CHECK { "id": 1317, "name": "E1M9 - Firemace", "pos": ["E1M9",7104,2632,-236], "keys": [] }
+AP-CHECK { "id": 1229, "name": "E1M9 - Claw Orbs [7128,2488]", "pos": ["E1M9",7128,2488,-236], "keys": [] }
+AP-CHECK { "id": 1281, "name": "E1M9 - Energy Orb [7104,2488]", "pos": ["E1M9",7104,2488,-236], "keys": [] }
+AP-CHECK { "id": 1228, "name": "E1M9 - Claw Orbs [7088,2488]", "pos": ["E1M9",7088,2488,-236], "keys": [] }
+AP-CHECK { "id": 1308, "name": "E1M9 - Ethereal Arrows [6864,2488]", "pos": ["E1M9",6864,2488,-236], "keys": [] }
+AP-CHECK { "id": 1299, "name": "E1M9 - Ethereal Arrows [5864,1512]", "pos": ["E1M9",5864,1512,-256], "keys": [] }
+AP-CHECK { "id": 1296, "name": "E1M9 - Ethereal Arrows [5840,1576]", "pos": ["E1M9",5840,1576,-256], "keys": [] }
+AP-CHECK { "id": 1276, "name": "E1M9 - Energy Orb [6272,1280]", "pos": ["E1M9",6272,1280,-56], "keys": [] }
+AP-CHECK { "id": 1307, "name": "E1M9 - Ethereal Arrows [6528,1280]", "pos": ["E1M9",6528,1280,-56], "keys": [] }
+AP-CHECK { "id": 1279, "name": "E1M9 - Energy Orb [6784,1280]", "pos": ["E1M9",6784,1280,-56], "keys": [] }
+AP-CHECK { "id": 1252, "name": "E1M9 - Crystal Vial [6048,1656]", "pos": ["E1M9",6048,1656,-120], "keys": [] }
+AP-CHECK { "id": 1282, "name": "E1M9 - Energy Orb [7160,1704]", "pos": ["E1M9",7160,1704,-56], "keys": [] }
+AP-CHECK { "id": 1384, "name": "E1M9 - Quiver of Ethereal Arrows [E]", "pos": ["E1M9",7160,856,-56], "keys": [] }
+AP-CHECK { "id": 1253, "name": "E1M9 - Crystal Vial [6048,904]", "pos": ["E1M9",6048,904,8], "keys": [] }
+AP-CHECK { "id": 1397, "name": "E1M9 - Time Bomb of the Ancients [5920,608]", "pos": ["E1M9",5920,608,33], "keys": [] }
+AP-CHECK { "id": 1285, "name": "E1M9 - Energy Orb [SE]", "pos": ["E1M9",5968,584,33], "keys": [] }
+AP-CHECK { "id": 1235, "name": "E1M9 - Claw Orbs [SE]", "pos": ["E1M9",5968,584,33], "keys": [] }
+AP-CHECK { "id": 1383, "name": "E1M9 - Quiver of Ethereal Arrows [5896,656]", "pos": ["E1M9",5896,656,33], "keys": [] }
+AP-CHECK { "id": 1300, "name": "E1M9 - Ethereal Arrows [5896,656]", "pos": ["E1M9",5896,656,33], "keys": [] }
+AP-CHECK { "id": 1348, "name": "E1M9 - Hellstaff Runes [7720,760]", "pos": ["E1M9",7720,760,-31], "keys": [] }
+AP-CHECK { "id": 1367, "name": "E1M9 - Mace Spheres [SE]", "pos": ["E1M9",7792,760,-31], "keys": [] }
+AP-CHECK { "id": 1260, "name": "E1M9 - Crystal Vial [7856,760]", "pos": ["E1M9",7856,760,-31], "keys": [] }
+AP-CHECK { "id": 1311, "name": "E1M9 - Ethereal Arrows [7912,760]", "pos": ["E1M9",7912,760,-31], "keys": [] }
+AP-CHECK { "id": 1312, "name": "E1M9 - Ethereal Arrows [8320,1112]", "pos": ["E1M9",8320,1112,-31], "keys": [] }
+AP-CHECK { "id": 1406, "name": "E1M9 - Wand Crystals [E]", "pos": ["E1M9",8336,1184,-31], "keys": [] }
+AP-CHECK { "id": 1233, "name": "E1M9 - Claw Orbs [8344,1256]", "pos": ["E1M9",8344,1256,-31], "keys": [] }
+AP-CHECK { "id": 1399, "name": "E1M9 - Time Bomb of the Ancients [E]", "pos": ["E1M9",8344,1320,-31], "keys": [] }
+AP-CHECK { "id": 1329, "name": "E1M9 - Flame Orbs [8336,1384]", "pos": ["E1M9",8336,1384,-31], "keys": [] }
+AP-CHECK { "id": 1350, "name": "E1M9 - Hellstaff Runes [8320,1448]", "pos": ["E1M9",8320,1448,-31], "keys": [] }
+AP-CHECK { "id": 1349, "name": "E1M9 - Hellstaff Runes [7912,1800]", "pos": ["E1M9",7912,1800,-31], "keys": [] }
+AP-CHECK { "id": 1328, "name": "E1M9 - Flame Orbs [7840,1800]", "pos": ["E1M9",7840,1800,-31], "keys": [] }
+AP-CHECK { "id": 1259, "name": "E1M9 - Crystal Vial [7760,1800]", "pos": ["E1M9",7760,1800,-31], "keys": [] }
+AP-CHECK { "id": 1230, "name": "E1M9 - Claw Orbs [7688,1800]", "pos": ["E1M9",7688,1800,-31], "keys": [] }
+AP-CHECK { "id": 1369, "name": "E1M9 - Morph Ovum", "pos": ["E1M9",7800,1280,-60], "keys": [] }
+AP-CHECK { "id": 1363, "name": "E1M9 - Mace Spheres [7448,3080]", "pos": ["E1M9",7448,3080,-280], "keys": [] }
+AP-CHECK { "id": 1232, "name": "E1M9 - Claw Orbs [7760,3616]", "pos": ["E1M9",7760,3616,-320], "keys": [] }
+AP-CHECK { "id": 1376, "name": "E1M9 - Quartz Flask [8000,3608]", "pos": ["E1M9",8000,3608,-320], "keys": [] }
+AP-CHECK { "id": 1377, "name": "E1M9 - Quartz Flask [8008,3656]", "pos": ["E1M9",8008,3656,-320], "keys": [] }
+AP-CHECK { "id": 1231, "name": "E1M9 - Claw Orbs [7744,3568]", "pos": ["E1M9",7744,3568,-320], "keys": [] }
+AP-CHECK { "id": 1310, "name": "E1M9 - Ethereal Arrows [7768,3280]", "pos": ["E1M9",7768,3280,-320], "keys": [] }
+AP-CHECK { "id": 1309, "name": "E1M9 - Ethereal Arrows [7568,3160]", "pos": ["E1M9",7568,3160,-320], "keys": [] }
+AP-CHECK { "id": 1365, "name": "E1M9 - Mace Spheres [7808,4152]", "pos": ["E1M9",7808,4152,-296], "keys": [] }
+AP-CHECK { "id": 1364, "name": "E1M9 - Mace Spheres [7520,4296]", "pos": ["E1M9",7520,4296,-296], "keys": [] }
+AP-CHECK { "id": 1391, "name": "E1M9 - Silver Shield [NE]", "pos": ["E1M9",7000,3384,-286], "keys": [] }
+AP-CHECK { "id": 1256, "name": "E1M9 - Crystal Vial [6912,3648]", "pos": ["E1M9",6912,3648,-296], "keys": [] }
+AP-CHECK { "id": 1257, "name": "E1M9 - Crystal Vial [7104,3648]", "pos": ["E1M9",7104,3648,-296], "keys": [] }
+AP-CHECK { "id": 1372, "name": "E1M9 - Pile of Mace Spheres", "pos": ["E1M9",7376,3552,-278], "keys": [] }
+AP-CHECK { "id": 1362, "name": "E1M9 - Mace Spheres [7376,3552]", "pos": ["E1M9",7376,3552,-278], "keys": [] }
+AP-CHECK { "id": 1283, "name": "E1M9 - Energy Orb [NE]", "pos": ["E1M9",5352,4112,-252], "keys": [] }
+AP-CHECK { "id": 1342, "name": "E1M9 - Hellstaff Runes [5336,3208]", "pos": ["E1M9",5336,3208,-252], "keys": [] }
+AP-CHECK { "id": 1333, "name": "E1M9 - Greater Runes [E]", "pos": ["E1M9",5352,3184,-252], "keys": [] }
+AP-CHECK { "id": 1343, "name": "E1M9 - Hellstaff Runes [5376,3168]", "pos": ["E1M9",5376,3168,-252], "keys": [] }
+AP-CHECK { "id": 1226, "name": "E1M9 - Claw Orbs [6400,3168]", "pos": ["E1M9",6400,3168,-252], "keys": [] }
+AP-CHECK { "id": 1278, "name": "E1M9 - Energy Orb [6424,3184]", "pos": ["E1M9",6424,3184,-252], "keys": [] }
+AP-CHECK { "id": 1227, "name": "E1M9 - Claw Orbs [6440,3208]", "pos": ["E1M9",6440,3208,-252], "keys": [] }
+AP-CHECK { "id": 1306, "name": "E1M9 - Ethereal Arrows [6440,4088]", "pos": ["E1M9",6440,4088,-252], "keys": [] }
+AP-CHECK { "id": 1385, "name": "E1M9 - Quiver of Ethereal Arrows [NE]", "pos": ["E1M9",6424,4112,-252], "keys": [] }
+AP-CHECK { "id": 1305, "name": "E1M9 - Ethereal Arrows [6400,4128]", "pos": ["E1M9",6400,4128,-252], "keys": [] }
+AP-CHECK { "id": 1360, "name": "E1M9 - Mace Spheres [6016,3776]", "pos": ["E1M9",6016,3776,-264], "keys": [] }
+AP-CHECK { "id": 1359, "name": "E1M9 - Mace Spheres [6016,3520]", "pos": ["E1M9",6016,3520,-264], "keys": [] }
+AP-CHECK { "id": 1357, "name": "E1M9 - Mace Spheres [5760,3520]", "pos": ["E1M9",5760,3520,-264], "keys": [] }
+AP-CHECK { "id": 1358, "name": "E1M9 - Mace Spheres [5760,3776]", "pos": ["E1M9",5760,3776,-264], "keys": [] }
+AP-CHECK { "id": 1361, "name": "E1M9 - Mace Spheres [7088,4336]", "pos": ["E1M9",7088,4336,-296], "keys": [] }
+AP-CHECK { "id": 1258, "name": "E1M9 - Crystal Vial [7152,4328]", "pos": ["E1M9",7152,4328,-296], "keys": [] }
+AP-CHECK { "id": 1370, "name": "E1M9 - Mystic Urn", "pos": ["E1M9",2976,-224,72], "keys": [] }
+AP-CHECK { "id": 1389, "name": "E1M9 - Secret 3353", "pos": ["E1M9","secret","sector",3353], "keys": [] }
+AP-CHECK { "id": 1374, "name": "E1M9 - Quartz Flask [2032,3888]", "pos": ["E1M9",2032,3888,-12], "keys": [] }
+AP-CHECK { "id": 1387, "name": "E1M9 - Secret 2267", "pos": ["E1M9","secret","sector",2267], "keys": [] }
+AP-CHECK { "id": 1390, "name": "E1M9 - Shadowsphere", "pos": ["E1M9",1784,4472,-104], "keys": [] }
+AP-CHECK { "id": 1373, "name": "E1M9 - Quartz Flask [1832,4432]", "pos": ["E1M9",1832,4432,-104], "keys": [] }
+AP-CHECK { "id": 1393, "name": "E1M9 - Time Bomb of the Ancients [2344,4368]", "pos": ["E1M9",2344,4368,-112], "keys": [] }
+AP-CHECK { "id": 1394, "name": "E1M9 - Time Bomb of the Ancients [2368,4264]", "pos": ["E1M9",2368,4264,-112], "keys": [] }
+AP-CHECK { "id": 1375, "name": "E1M9 - Quartz Flask [2440,4472]", "pos": ["E1M9",2440,4472,-119], "keys": [] }
+AP-CHECK { "id": 1243, "name": "E1M9 - Crystal Vial [2528,4560]", "pos": ["E1M9",2528,4560,-119], "keys": [] }
+AP-CHECK { "id": 1242, "name": "E1M9 - Crystal Vial [2296,4656]", "pos": ["E1M9",2296,4656,-119], "keys": [] }
+AP-CHECK { "id": 1353, "name": "E1M9 - Hellstaff [E]", "pos": ["E1M9",4176,5280,-119], "keys": [] }
+AP-CHECK { "id": 1341, "name": "E1M9 - Hellstaff Runes [4216,5336]", "pos": ["E1M9",4216,5336,-119], "keys": [] }
+AP-CHECK { "id": 1340, "name": "E1M9 - Hellstaff Runes [4120,5240]", "pos": ["E1M9",4120,5240,-119], "keys": [] }
+AP-CHECK { "id": 1356, "name": "E1M9 - Mace Spheres [4248,5424]", "pos": ["E1M9",4248,5424,-144], "keys": [] }
+AP-CHECK { "id": 1355, "name": "E1M9 - Mace Spheres [4240,5472]", "pos": ["E1M9",4240,5472,-144], "keys": [] }
+AP-CHECK { "id": 1314, "name": "E1M9 - Ethereal Crossbow [N]", "pos": ["E1M9",4200,5552,-119], "keys": [] }
+AP-CHECK { "id": 1313, "name": "E1M9 - Ethereal Arrows [N]", "pos": ["E1M9",4144,5608,-119], "keys": [] }
+AP-CHECK { "id": 1330, "name": "E1M9 - Flame Orbs [N]", "pos": ["E1M9",4024,5656,-144], "keys": [] }
+AP-CHECK { "id": 1284, "name": "E1M9 - Energy Orb [N]", "pos": ["E1M9",3904,5608,-119], "keys": [] }
+AP-CHECK { "id": 1263, "name": "E1M9 - Dragon Claw [N]", "pos": ["E1M9",3848,5552,-119], "keys": [] }
+AP-CHECK { "id": 1211, "name": "E1M9 - Blue Key", "pos": ["E1M9",3264,6416,-144], "keys": [] }
+AP-CHECK { "id": 1316, "name": "E1M9 - Exit", "pos": ["E1M9","exit"], "keys": ["KeyBlue"] }
